@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-us-data/cdl-waypoint-mcp",
+  "title": "CDL Waypoint",
+  "description": "State DOT medical card rules, CDL fees, DOT physical clinics and CDL schools for US truck drivers",
+  "version": "0.1.0",
+  "websiteUrl": "https://cdldotguide.com/developers/",
+  "repository": {
+    "url": "https://github.com/open-us-data/cdl-waypoint-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "cdl-waypoint-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CDL_WAYPOINT_CACHE_TTL_SECONDS",
+          "description": "How long API files stay in the in-memory cache, in seconds (default 21600)",
+          "isRequired": false,
+          "format": "number"
+        }
+      ]
+    }
+  ]
+}

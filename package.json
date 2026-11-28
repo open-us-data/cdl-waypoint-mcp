@@ -1,0 +1,49 @@
+{
+  "name": "cdl-waypoint-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for CDL Waypoint data: state DOT medical card rules, CDL fees, DOT physical clinics, CDL schools and two federal-rule calculators.",
+  "mcpName": "io.github.open-us-data/cdl-waypoint-mcp",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "cdl-waypoint-mcp": "bin/cdl-waypoint-mcp.js"
+  },
+  "main": "src/server.js",
+  "exports": {
+    ".": "./src/server.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/cdl-waypoint-mcp.js",
+    "start:http": "node bin/cdl-waypoint-mcp.js --http",
+    "test": "node --test test/*.test.js",
+    "test:live": "CDL_WAYPOINT_LIVE=1 node --test test/live.test.js",
+    "record-fixtures": "node scripts/record-fixtures.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cdl",
+    "dot-physical",
+    "trucking",
+    "fmcsa",
+    "medical-card"
+  ],
+  "homepage": "https://cdldotguide.com/developers/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-us-data/cdl-waypoint-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

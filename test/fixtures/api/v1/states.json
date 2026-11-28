@@ -1,0 +1,1450 @@
+{
+    "meta": {
+        "api": "CDL Waypoint data API",
+        "version": "1.0.0",
+        "url": "https://cdldotguide.com/api/v1/states.json",
+        "page": "https://cdldotguide.com/",
+        "data_as_of": "2026-11-11",
+        "terms": {
+            "url": "https://cdldotguide.com/terms/",
+            "sources": "https://cdldotguide.com/sources/",
+            "attribution": "Name CDL Waypoint and the original source of each record (see `sources` in https://cdldotguide.com/api/v1/index.json).",
+            "licence": "The government source data is not subject to copyright (see each source). No licence has been chosen yet for the compiled data set as a whole; reading and quoting with attribution is welcome.",
+            "notes": [
+                "Listings come from public government data and can be out of date: check any provider with the official registry before you pay or travel.",
+                "Clinic listings do not confirm DOT certification: only an examiner on the FMCSA National Registry can do a DOT physical (https://nationalregistry.fmcsa.dot.gov/search-medical-examiners).",
+                "Do not use the data to send unsolicited bulk messages to listed providers."
+            ]
+        }
+    },
+    "states": [
+        {
+            "code": "AL",
+            "name": "Alabama",
+            "slug": "alabama",
+            "data": "https://cdldotguide.com/api/v1/states/al.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/alabama/",
+                "cdl_schools": "https://cdldotguide.com/alabama/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/alabama/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/alabama/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 270,
+                "clinics_occupational_medicine": 38,
+                "clinics_nppes": 270,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 100,
+                "clinic_city_pages": 25,
+                "cdl_training_locations": 104,
+                "cdl_training_in_person": 77,
+                "cdl_training_traveling": 27,
+                "cdl_training_private_enrollment_only": 355,
+                "school_cities": 52,
+                "school_city_pages": 7
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "AK",
+            "name": "Alaska",
+            "slug": "alaska",
+            "data": "https://cdldotguide.com/api/v1/states/ak.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/alaska/",
+                "cdl_schools": "https://cdldotguide.com/alaska/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/alaska/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/alaska/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 47,
+                "clinics_occupational_medicine": 9,
+                "clinics_nppes": 47,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 15,
+                "clinic_city_pages": 6,
+                "cdl_training_locations": 14,
+                "cdl_training_in_person": 12,
+                "cdl_training_traveling": 2,
+                "cdl_training_private_enrollment_only": 80,
+                "school_cities": 8,
+                "school_city_pages": 1
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "AZ",
+            "name": "Arizona",
+            "slug": "arizona",
+            "data": "https://cdldotguide.com/api/v1/states/az.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/arizona/",
+                "cdl_schools": "https://cdldotguide.com/arizona/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/arizona/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/arizona/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 607,
+                "clinics_occupational_medicine": 90,
+                "clinics_nppes": 552,
+                "network_locations_dot_offered": 55,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 62,
+                "clinic_city_pages": 30,
+                "cdl_training_locations": 100,
+                "cdl_training_in_person": 80,
+                "cdl_training_traveling": 20,
+                "cdl_training_private_enrollment_only": 348,
+                "school_cities": 45,
+                "school_city_pages": 5
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "AR",
+            "name": "Arkansas",
+            "slug": "arkansas",
+            "data": "https://cdldotguide.com/api/v1/states/ar.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/arkansas/",
+                "cdl_schools": "https://cdldotguide.com/arkansas/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/arkansas/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/arkansas/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 97,
+                "clinics_occupational_medicine": 20,
+                "clinics_nppes": 97,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 50,
+                "clinic_city_pages": 9,
+                "cdl_training_locations": 87,
+                "cdl_training_in_person": 64,
+                "cdl_training_traveling": 23,
+                "cdl_training_private_enrollment_only": 409,
+                "school_cities": 49,
+                "school_city_pages": 2
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "CA",
+            "name": "California",
+            "slug": "california",
+            "data": "https://cdldotguide.com/api/v1/states/ca.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/california/",
+                "cdl_schools": "https://cdldotguide.com/california/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/california/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/california/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 1771,
+                "clinics_occupational_medicine": 376,
+                "clinics_nppes": 1771,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 370,
+                "clinic_city_pages": 191,
+                "cdl_training_locations": 576,
+                "cdl_training_in_person": 483,
+                "cdl_training_traveling": 93,
+                "cdl_training_private_enrollment_only": 1594,
+                "school_cities": 214,
+                "school_city_pages": 43
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "CO",
+            "name": "Colorado",
+            "slug": "colorado",
+            "data": "https://cdldotguide.com/api/v1/states/co.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/colorado/",
+                "cdl_schools": "https://cdldotguide.com/colorado/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/colorado/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/colorado/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 476,
+                "clinics_occupational_medicine": 81,
+                "clinics_nppes": 469,
+                "network_locations_dot_offered": 7,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 71,
+                "clinic_city_pages": 31,
+                "cdl_training_locations": 85,
+                "cdl_training_in_person": 67,
+                "cdl_training_traveling": 18,
+                "cdl_training_private_enrollment_only": 385,
+                "school_cities": 48,
+                "school_city_pages": 5
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "CT",
+            "name": "Connecticut",
+            "slug": "connecticut",
+            "data": "https://cdldotguide.com/api/v1/states/ct.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/connecticut/",
+                "cdl_schools": "https://cdldotguide.com/connecticut/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/connecticut/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/connecticut/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 165,
+                "clinics_occupational_medicine": 29,
+                "clinics_nppes": 165,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 63,
+                "clinic_city_pages": 26,
+                "cdl_training_locations": 24,
+                "cdl_training_in_person": 18,
+                "cdl_training_traveling": 6,
+                "cdl_training_private_enrollment_only": 172,
+                "school_cities": 17,
+                "school_city_pages": 0
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "DE",
+            "name": "Delaware",
+            "slug": "delaware",
+            "data": "https://cdldotguide.com/api/v1/states/de.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/delaware/",
+                "cdl_schools": "https://cdldotguide.com/delaware/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/delaware/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/delaware/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 85,
+                "clinics_occupational_medicine": 11,
+                "clinics_nppes": 85,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 21,
+                "clinic_city_pages": 9,
+                "cdl_training_locations": 32,
+                "cdl_training_in_person": 16,
+                "cdl_training_traveling": 16,
+                "cdl_training_private_enrollment_only": 88,
+                "school_cities": 9,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "DC",
+            "name": "District of Columbia",
+            "slug": "district-of-columbia",
+            "data": "https://cdldotguide.com/api/v1/states/dc.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/district-of-columbia/",
+                "cdl_schools": "https://cdldotguide.com/district-of-columbia/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/district-of-columbia/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/district-of-columbia/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 29,
+                "clinics_occupational_medicine": 3,
+                "clinics_nppes": 29,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 1,
+                "clinic_city_pages": 1,
+                "cdl_training_locations": 14,
+                "cdl_training_in_person": 3,
+                "cdl_training_traveling": 11,
+                "cdl_training_private_enrollment_only": 16,
+                "school_cities": 1,
+                "school_city_pages": 1
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "FL",
+            "name": "Florida",
+            "slug": "florida",
+            "data": "https://cdldotguide.com/api/v1/states/fl.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/florida/",
+                "cdl_schools": "https://cdldotguide.com/florida/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/florida/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/florida/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 1582,
+                "clinics_occupational_medicine": 195,
+                "clinics_nppes": 1582,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 250,
+                "clinic_city_pages": 135,
+                "cdl_training_locations": 164,
+                "cdl_training_in_person": 131,
+                "cdl_training_traveling": 33,
+                "cdl_training_private_enrollment_only": 420,
+                "school_cities": 68,
+                "school_city_pages": 11
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "GA",
+            "name": "Georgia",
+            "slug": "georgia",
+            "data": "https://cdldotguide.com/api/v1/states/ga.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/georgia/",
+                "cdl_schools": "https://cdldotguide.com/georgia/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/georgia/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/georgia/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 566,
+                "clinics_occupational_medicine": 114,
+                "clinics_nppes": 566,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 143,
+                "clinic_city_pages": 67,
+                "cdl_training_locations": 115,
+                "cdl_training_in_person": 93,
+                "cdl_training_traveling": 22,
+                "cdl_training_private_enrollment_only": 501,
+                "school_cities": 71,
+                "school_city_pages": 4
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "HI",
+            "name": "Hawaii",
+            "slug": "hawaii",
+            "data": "https://cdldotguide.com/api/v1/states/hi.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/hawaii/",
+                "cdl_schools": "https://cdldotguide.com/hawaii/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/hawaii/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/hawaii/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 74,
+                "clinics_occupational_medicine": 10,
+                "clinics_nppes": 74,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 25,
+                "clinic_city_pages": 5,
+                "cdl_training_locations": 42,
+                "cdl_training_in_person": 30,
+                "cdl_training_traveling": 12,
+                "cdl_training_private_enrollment_only": 85,
+                "school_cities": 14,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "ID",
+            "name": "Idaho",
+            "slug": "idaho",
+            "data": "https://cdldotguide.com/api/v1/states/id.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/idaho/",
+                "cdl_schools": "https://cdldotguide.com/idaho/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/idaho/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/idaho/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 80,
+                "clinics_occupational_medicine": 28,
+                "clinics_nppes": 80,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 31,
+                "clinic_city_pages": 8,
+                "cdl_training_locations": 61,
+                "cdl_training_in_person": 43,
+                "cdl_training_traveling": 18,
+                "cdl_training_private_enrollment_only": 373,
+                "school_cities": 31,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "IL",
+            "name": "Illinois",
+            "slug": "illinois",
+            "data": "https://cdldotguide.com/api/v1/states/il.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/illinois/",
+                "cdl_schools": "https://cdldotguide.com/illinois/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/illinois/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/illinois/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 476,
+                "clinics_occupational_medicine": 112,
+                "clinics_nppes": 476,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 162,
+                "clinic_city_pages": 60,
+                "cdl_training_locations": 139,
+                "cdl_training_in_person": 129,
+                "cdl_training_traveling": 10,
+                "cdl_training_private_enrollment_only": 1621,
+                "school_cities": 81,
+                "school_city_pages": 5
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "IN",
+            "name": "Indiana",
+            "slug": "indiana",
+            "data": "https://cdldotguide.com/api/v1/states/in.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/indiana/",
+                "cdl_schools": "https://cdldotguide.com/indiana/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/indiana/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/indiana/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 302,
+                "clinics_occupational_medicine": 114,
+                "clinics_nppes": 302,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 86,
+                "clinic_city_pages": 27,
+                "cdl_training_locations": 200,
+                "cdl_training_in_person": 175,
+                "cdl_training_traveling": 25,
+                "cdl_training_private_enrollment_only": 675,
+                "school_cities": 110,
+                "school_city_pages": 15
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "IA",
+            "name": "Iowa",
+            "slug": "iowa",
+            "data": "https://cdldotguide.com/api/v1/states/ia.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/iowa/",
+                "cdl_schools": "https://cdldotguide.com/iowa/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/iowa/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/iowa/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 47,
+                "clinics_occupational_medicine": 14,
+                "clinics_nppes": 47,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 26,
+                "clinic_city_pages": 5,
+                "cdl_training_locations": 67,
+                "cdl_training_in_person": 58,
+                "cdl_training_traveling": 9,
+                "cdl_training_private_enrollment_only": 304,
+                "school_cities": 45,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "KS",
+            "name": "Kansas",
+            "slug": "kansas",
+            "data": "https://cdldotguide.com/api/v1/states/ks.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/kansas/",
+                "cdl_schools": "https://cdldotguide.com/kansas/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/kansas/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/kansas/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 127,
+                "clinics_occupational_medicine": 33,
+                "clinics_nppes": 122,
+                "network_locations_dot_offered": 5,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 36,
+                "clinic_city_pages": 15,
+                "cdl_training_locations": 61,
+                "cdl_training_in_person": 51,
+                "cdl_training_traveling": 10,
+                "cdl_training_private_enrollment_only": 806,
+                "school_cities": 36,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "KY",
+            "name": "Kentucky",
+            "slug": "kentucky",
+            "data": "https://cdldotguide.com/api/v1/states/ky.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/kentucky/",
+                "cdl_schools": "https://cdldotguide.com/kentucky/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/kentucky/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/kentucky/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 187,
+                "clinics_occupational_medicine": 54,
+                "clinics_nppes": 187,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 62,
+                "clinic_city_pages": 16,
+                "cdl_training_locations": 97,
+                "cdl_training_in_person": 84,
+                "cdl_training_traveling": 13,
+                "cdl_training_private_enrollment_only": 475,
+                "school_cities": 59,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "LA",
+            "name": "Louisiana",
+            "slug": "louisiana",
+            "data": "https://cdldotguide.com/api/v1/states/la.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/louisiana/",
+                "cdl_schools": "https://cdldotguide.com/louisiana/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/louisiana/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/louisiana/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 300,
+                "clinics_occupational_medicine": 38,
+                "clinics_nppes": 300,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 86,
+                "clinic_city_pages": 28,
+                "cdl_training_locations": 102,
+                "cdl_training_in_person": 81,
+                "cdl_training_traveling": 21,
+                "cdl_training_private_enrollment_only": 181,
+                "school_cities": 49,
+                "school_city_pages": 7
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "ME",
+            "name": "Maine",
+            "slug": "maine",
+            "data": "https://cdldotguide.com/api/v1/states/me.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/maine/",
+                "cdl_schools": "https://cdldotguide.com/maine/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/maine/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/maine/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 110,
+                "clinics_occupational_medicine": 29,
+                "clinics_nppes": 110,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 46,
+                "clinic_city_pages": 14,
+                "cdl_training_locations": 59,
+                "cdl_training_in_person": 47,
+                "cdl_training_traveling": 12,
+                "cdl_training_private_enrollment_only": 407,
+                "school_cities": 35,
+                "school_city_pages": 2
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MD",
+            "name": "Maryland",
+            "slug": "maryland",
+            "data": "https://cdldotguide.com/api/v1/states/md.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/maryland/",
+                "cdl_schools": "https://cdldotguide.com/maryland/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/maryland/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/maryland/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 496,
+                "clinics_occupational_medicine": 51,
+                "clinics_nppes": 471,
+                "network_locations_dot_offered": 25,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 128,
+                "clinic_city_pages": 61,
+                "cdl_training_locations": 101,
+                "cdl_training_in_person": 82,
+                "cdl_training_traveling": 19,
+                "cdl_training_private_enrollment_only": 347,
+                "school_cities": 52,
+                "school_city_pages": 6
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MA",
+            "name": "Massachusetts",
+            "slug": "massachusetts",
+            "data": "https://cdldotguide.com/api/v1/states/ma.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/massachusetts/",
+                "cdl_schools": "https://cdldotguide.com/massachusetts/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/massachusetts/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/massachusetts/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 321,
+                "clinics_occupational_medicine": 32,
+                "clinics_nppes": 321,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 130,
+                "clinic_city_pages": 43,
+                "cdl_training_locations": 45,
+                "cdl_training_in_person": 35,
+                "cdl_training_traveling": 10,
+                "cdl_training_private_enrollment_only": 360,
+                "school_cities": 28,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MI",
+            "name": "Michigan",
+            "slug": "michigan",
+            "data": "https://cdldotguide.com/api/v1/states/mi.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/michigan/",
+                "cdl_schools": "https://cdldotguide.com/michigan/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/michigan/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/michigan/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 782,
+                "clinics_occupational_medicine": 97,
+                "clinics_nppes": 782,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 184,
+                "clinic_city_pages": 88,
+                "cdl_training_locations": 62,
+                "cdl_training_in_person": 55,
+                "cdl_training_traveling": 7,
+                "cdl_training_private_enrollment_only": 821,
+                "school_cities": 43,
+                "school_city_pages": 4
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MN",
+            "name": "Minnesota",
+            "slug": "minnesota",
+            "data": "https://cdldotguide.com/api/v1/states/mn.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/minnesota/",
+                "cdl_schools": "https://cdldotguide.com/minnesota/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/minnesota/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/minnesota/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 161,
+                "clinics_occupational_medicine": 30,
+                "clinics_nppes": 161,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 71,
+                "clinic_city_pages": 17,
+                "cdl_training_locations": 70,
+                "cdl_training_in_person": 57,
+                "cdl_training_traveling": 13,
+                "cdl_training_private_enrollment_only": 753,
+                "school_cities": 47,
+                "school_city_pages": 1
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MS",
+            "name": "Mississippi",
+            "slug": "mississippi",
+            "data": "https://cdldotguide.com/api/v1/states/ms.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/mississippi/",
+                "cdl_schools": "https://cdldotguide.com/mississippi/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/mississippi/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/mississippi/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 131,
+                "clinics_occupational_medicine": 9,
+                "clinics_nppes": 131,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 52,
+                "clinic_city_pages": 18,
+                "cdl_training_locations": 138,
+                "cdl_training_in_person": 120,
+                "cdl_training_traveling": 18,
+                "cdl_training_private_enrollment_only": 260,
+                "school_cities": 76,
+                "school_city_pages": 8
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MO",
+            "name": "Missouri",
+            "slug": "missouri",
+            "data": "https://cdldotguide.com/api/v1/states/mo.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/missouri/",
+                "cdl_schools": "https://cdldotguide.com/missouri/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/missouri/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/missouri/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 242,
+                "clinics_occupational_medicine": 50,
+                "clinics_nppes": 238,
+                "network_locations_dot_offered": 4,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 84,
+                "clinic_city_pages": 25,
+                "cdl_training_locations": 134,
+                "cdl_training_in_person": 115,
+                "cdl_training_traveling": 19,
+                "cdl_training_private_enrollment_only": 839,
+                "school_cities": 88,
+                "school_city_pages": 7
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "MT",
+            "name": "Montana",
+            "slug": "montana",
+            "data": "https://cdldotguide.com/api/v1/states/mt.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/montana/",
+                "cdl_schools": "https://cdldotguide.com/montana/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/montana/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/montana/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 44,
+                "clinics_occupational_medicine": 24,
+                "clinics_nppes": 44,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 23,
+                "clinic_city_pages": 7,
+                "cdl_training_locations": 94,
+                "cdl_training_in_person": 74,
+                "cdl_training_traveling": 20,
+                "cdl_training_private_enrollment_only": 347,
+                "school_cities": 41,
+                "school_city_pages": 9
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NE",
+            "name": "Nebraska",
+            "slug": "nebraska",
+            "data": "https://cdldotguide.com/api/v1/states/ne.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/nebraska/",
+                "cdl_schools": "https://cdldotguide.com/nebraska/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/nebraska/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/nebraska/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 73,
+                "clinics_occupational_medicine": 12,
+                "clinics_nppes": 71,
+                "network_locations_dot_offered": 2,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 21,
+                "clinic_city_pages": 4,
+                "cdl_training_locations": 73,
+                "cdl_training_in_person": 55,
+                "cdl_training_traveling": 18,
+                "cdl_training_private_enrollment_only": 344,
+                "school_cities": 38,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NV",
+            "name": "Nevada",
+            "slug": "nevada",
+            "data": "https://cdldotguide.com/api/v1/states/nv.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/nevada/",
+                "cdl_schools": "https://cdldotguide.com/nevada/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/nevada/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/nevada/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 186,
+                "clinics_occupational_medicine": 30,
+                "clinics_nppes": 186,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 18,
+                "clinic_city_pages": 10,
+                "cdl_training_locations": 36,
+                "cdl_training_in_person": 25,
+                "cdl_training_traveling": 11,
+                "cdl_training_private_enrollment_only": 129,
+                "school_cities": 12,
+                "school_city_pages": 2
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NH",
+            "name": "New Hampshire",
+            "slug": "new-hampshire",
+            "data": "https://cdldotguide.com/api/v1/states/nh.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/new-hampshire/",
+                "cdl_schools": "https://cdldotguide.com/new-hampshire/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/new-hampshire/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/new-hampshire/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 85,
+                "clinics_occupational_medicine": 13,
+                "clinics_nppes": 85,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 36,
+                "clinic_city_pages": 10,
+                "cdl_training_locations": 34,
+                "cdl_training_in_person": 19,
+                "cdl_training_traveling": 15,
+                "cdl_training_private_enrollment_only": 268,
+                "school_cities": 13,
+                "school_city_pages": 1
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NJ",
+            "name": "New Jersey",
+            "slug": "new-jersey",
+            "data": "https://cdldotguide.com/api/v1/states/nj.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/new-jersey/",
+                "cdl_schools": "https://cdldotguide.com/new-jersey/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/new-jersey/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/new-jersey/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 464,
+                "clinics_occupational_medicine": 86,
+                "clinics_nppes": 458,
+                "network_locations_dot_offered": 6,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 199,
+                "clinic_city_pages": 61,
+                "cdl_training_locations": 220,
+                "cdl_training_in_person": 201,
+                "cdl_training_traveling": 19,
+                "cdl_training_private_enrollment_only": 618,
+                "school_cities": 119,
+                "school_city_pages": 15
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NM",
+            "name": "New Mexico",
+            "slug": "new-mexico",
+            "data": "https://cdldotguide.com/api/v1/states/nm.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/new-mexico/",
+                "cdl_schools": "https://cdldotguide.com/new-mexico/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/new-mexico/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/new-mexico/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 108,
+                "clinics_occupational_medicine": 22,
+                "clinics_nppes": 108,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 28,
+                "clinic_city_pages": 10,
+                "cdl_training_locations": 72,
+                "cdl_training_in_person": 58,
+                "cdl_training_traveling": 14,
+                "cdl_training_private_enrollment_only": 140,
+                "school_cities": 37,
+                "school_city_pages": 4
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NY",
+            "name": "New York",
+            "slug": "new-york",
+            "data": "https://cdldotguide.com/api/v1/states/ny.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/new-york/",
+                "cdl_schools": "https://cdldotguide.com/new-york/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/new-york/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/new-york/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 646,
+                "clinics_occupational_medicine": 66,
+                "clinics_nppes": 646,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 218,
+                "clinic_city_pages": 55,
+                "cdl_training_locations": 195,
+                "cdl_training_in_person": 176,
+                "cdl_training_traveling": 19,
+                "cdl_training_private_enrollment_only": 1573,
+                "school_cities": 128,
+                "school_city_pages": 8
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "NC",
+            "name": "North Carolina",
+            "slug": "north-carolina",
+            "data": "https://cdldotguide.com/api/v1/states/nc.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/north-carolina/",
+                "cdl_schools": "https://cdldotguide.com/north-carolina/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/north-carolina/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/north-carolina/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 453,
+                "clinics_occupational_medicine": 59,
+                "clinics_nppes": 446,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 7,
+                "clinic_cities": 131,
+                "clinic_city_pages": 45,
+                "cdl_training_locations": 122,
+                "cdl_training_in_person": 106,
+                "cdl_training_traveling": 16,
+                "cdl_training_private_enrollment_only": 762,
+                "school_cities": 74,
+                "school_city_pages": 6
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "ND",
+            "name": "North Dakota",
+            "slug": "north-dakota",
+            "data": "https://cdldotguide.com/api/v1/states/nd.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/north-dakota/",
+                "cdl_schools": "https://cdldotguide.com/north-dakota/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/north-dakota/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/north-dakota/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 24,
+                "clinics_occupational_medicine": 10,
+                "clinics_nppes": 24,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 8,
+                "clinic_city_pages": 4,
+                "cdl_training_locations": 40,
+                "cdl_training_in_person": 32,
+                "cdl_training_traveling": 8,
+                "cdl_training_private_enrollment_only": 450,
+                "school_cities": 23,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "OH",
+            "name": "Ohio",
+            "slug": "ohio",
+            "data": "https://cdldotguide.com/api/v1/states/oh.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/ohio/",
+                "cdl_schools": "https://cdldotguide.com/ohio/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/ohio/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/ohio/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 445,
+                "clinics_occupational_medicine": 95,
+                "clinics_nppes": 445,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 181,
+                "clinic_city_pages": 48,
+                "cdl_training_locations": 70,
+                "cdl_training_in_person": 65,
+                "cdl_training_traveling": 5,
+                "cdl_training_private_enrollment_only": 1665,
+                "school_cities": 47,
+                "school_city_pages": 5
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "OK",
+            "name": "Oklahoma",
+            "slug": "oklahoma",
+            "data": "https://cdldotguide.com/api/v1/states/ok.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/oklahoma/",
+                "cdl_schools": "https://cdldotguide.com/oklahoma/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/oklahoma/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/oklahoma/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 234,
+                "clinics_occupational_medicine": 35,
+                "clinics_nppes": 225,
+                "network_locations_dot_offered": 9,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 64,
+                "clinic_city_pages": 17,
+                "cdl_training_locations": 125,
+                "cdl_training_in_person": 106,
+                "cdl_training_traveling": 19,
+                "cdl_training_private_enrollment_only": 311,
+                "school_cities": 57,
+                "school_city_pages": 6
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "OR",
+            "name": "Oregon",
+            "slug": "oregon",
+            "data": "https://cdldotguide.com/api/v1/states/or.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/oregon/",
+                "cdl_schools": "https://cdldotguide.com/oregon/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/oregon/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/oregon/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 122,
+                "clinics_occupational_medicine": 33,
+                "clinics_nppes": 122,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 38,
+                "clinic_city_pages": 10,
+                "cdl_training_locations": 62,
+                "cdl_training_in_person": 51,
+                "cdl_training_traveling": 11,
+                "cdl_training_private_enrollment_only": 481,
+                "school_cities": 34,
+                "school_city_pages": 2
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "PA",
+            "name": "Pennsylvania",
+            "slug": "pennsylvania",
+            "data": "https://cdldotguide.com/api/v1/states/pa.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/pennsylvania/",
+                "cdl_schools": "https://cdldotguide.com/pennsylvania/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/pennsylvania/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/pennsylvania/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 575,
+                "clinics_occupational_medicine": 111,
+                "clinics_nppes": 557,
+                "network_locations_dot_offered": 18,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 216,
+                "clinic_city_pages": 54,
+                "cdl_training_locations": 163,
+                "cdl_training_in_person": 145,
+                "cdl_training_traveling": 18,
+                "cdl_training_private_enrollment_only": 898,
+                "school_cities": 112,
+                "school_city_pages": 4
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "RI",
+            "name": "Rhode Island",
+            "slug": "rhode-island",
+            "data": "https://cdldotguide.com/api/v1/states/ri.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/rhode-island/",
+                "cdl_schools": "https://cdldotguide.com/rhode-island/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/rhode-island/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/rhode-island/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 59,
+                "clinics_occupational_medicine": 8,
+                "clinics_nppes": 59,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 20,
+                "clinic_city_pages": 8,
+                "cdl_training_locations": 13,
+                "cdl_training_in_person": 4,
+                "cdl_training_traveling": 9,
+                "cdl_training_private_enrollment_only": 95,
+                "school_cities": 4,
+                "school_city_pages": 0
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "SC",
+            "name": "South Carolina",
+            "slug": "south-carolina",
+            "data": "https://cdldotguide.com/api/v1/states/sc.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/south-carolina/",
+                "cdl_schools": "https://cdldotguide.com/south-carolina/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/south-carolina/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/south-carolina/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 181,
+                "clinics_occupational_medicine": 43,
+                "clinics_nppes": 181,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 65,
+                "clinic_city_pages": 21,
+                "cdl_training_locations": 71,
+                "cdl_training_in_person": 59,
+                "cdl_training_traveling": 12,
+                "cdl_training_private_enrollment_only": 322,
+                "school_cities": 36,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "SD",
+            "name": "South Dakota",
+            "slug": "south-dakota",
+            "data": "https://cdldotguide.com/api/v1/states/sd.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/south-dakota/",
+                "cdl_schools": "https://cdldotguide.com/south-dakota/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/south-dakota/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/south-dakota/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 32,
+                "clinics_occupational_medicine": 8,
+                "clinics_nppes": 32,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 8,
+                "clinic_city_pages": 4,
+                "cdl_training_locations": 52,
+                "cdl_training_in_person": 36,
+                "cdl_training_traveling": 16,
+                "cdl_training_private_enrollment_only": 197,
+                "school_cities": 24,
+                "school_city_pages": 1
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "TN",
+            "name": "Tennessee",
+            "slug": "tennessee",
+            "data": "https://cdldotguide.com/api/v1/states/tn.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/tennessee/",
+                "cdl_schools": "https://cdldotguide.com/tennessee/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/tennessee/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/tennessee/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 451,
+                "clinics_occupational_medicine": 70,
+                "clinics_nppes": 451,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 144,
+                "clinic_city_pages": 43,
+                "cdl_training_locations": 130,
+                "cdl_training_in_person": 91,
+                "cdl_training_traveling": 39,
+                "cdl_training_private_enrollment_only": 467,
+                "school_cities": 47,
+                "school_city_pages": 10
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "TX",
+            "name": "Texas",
+            "slug": "texas",
+            "data": "https://cdldotguide.com/api/v1/states/tx.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/texas/",
+                "cdl_schools": "https://cdldotguide.com/texas/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/texas/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/texas/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 1786,
+                "clinics_occupational_medicine": 326,
+                "clinics_nppes": 1748,
+                "network_locations_dot_offered": 38,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 292,
+                "clinic_city_pages": 126,
+                "cdl_training_locations": 431,
+                "cdl_training_in_person": 375,
+                "cdl_training_traveling": 56,
+                "cdl_training_private_enrollment_only": 1345,
+                "school_cities": 172,
+                "school_city_pages": 35
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "UT",
+            "name": "Utah",
+            "slug": "utah",
+            "data": "https://cdldotguide.com/api/v1/states/ut.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/utah/",
+                "cdl_schools": "https://cdldotguide.com/utah/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/utah/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/utah/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 85,
+                "clinics_occupational_medicine": 18,
+                "clinics_nppes": 85,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 36,
+                "clinic_city_pages": 9,
+                "cdl_training_locations": 92,
+                "cdl_training_in_person": 67,
+                "cdl_training_traveling": 25,
+                "cdl_training_private_enrollment_only": 337,
+                "school_cities": 35,
+                "school_city_pages": 7
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "VT",
+            "name": "Vermont",
+            "slug": "vermont",
+            "data": "https://cdldotguide.com/api/v1/states/vt.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/vermont/",
+                "cdl_schools": "https://cdldotguide.com/vermont/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/vermont/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/vermont/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 22,
+                "clinics_occupational_medicine": 7,
+                "clinics_nppes": 22,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 14,
+                "clinic_city_pages": 1,
+                "cdl_training_locations": 19,
+                "cdl_training_in_person": 13,
+                "cdl_training_traveling": 6,
+                "cdl_training_private_enrollment_only": 199,
+                "school_cities": 12,
+                "school_city_pages": 0
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "VA",
+            "name": "Virginia",
+            "slug": "virginia",
+            "data": "https://cdldotguide.com/api/v1/states/va.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/virginia/",
+                "cdl_schools": "https://cdldotguide.com/virginia/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/virginia/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/virginia/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 381,
+                "clinics_occupational_medicine": 65,
+                "clinics_nppes": 346,
+                "network_locations_dot_offered": 35,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 99,
+                "clinic_city_pages": 38,
+                "cdl_training_locations": 128,
+                "cdl_training_in_person": 108,
+                "cdl_training_traveling": 20,
+                "cdl_training_private_enrollment_only": 430,
+                "school_cities": 77,
+                "school_city_pages": 8
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "WA",
+            "name": "Washington",
+            "slug": "washington",
+            "data": "https://cdldotguide.com/api/v1/states/wa.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/washington/",
+                "cdl_schools": "https://cdldotguide.com/washington/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/washington/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/washington/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 202,
+                "clinics_occupational_medicine": 68,
+                "clinics_nppes": 202,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 63,
+                "clinic_city_pages": 20,
+                "cdl_training_locations": 149,
+                "cdl_training_in_person": 131,
+                "cdl_training_traveling": 18,
+                "cdl_training_private_enrollment_only": 525,
+                "school_cities": 83,
+                "school_city_pages": 10
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "WV",
+            "name": "West Virginia",
+            "slug": "west-virginia",
+            "data": "https://cdldotguide.com/api/v1/states/wv.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/west-virginia/",
+                "cdl_schools": "https://cdldotguide.com/west-virginia/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/west-virginia/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/west-virginia/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 86,
+                "clinics_occupational_medicine": 11,
+                "clinics_nppes": 86,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 37,
+                "clinic_city_pages": 12,
+                "cdl_training_locations": 63,
+                "cdl_training_in_person": 43,
+                "cdl_training_traveling": 20,
+                "cdl_training_private_enrollment_only": 249,
+                "school_cities": 35,
+                "school_city_pages": 1
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "WI",
+            "name": "Wisconsin",
+            "slug": "wisconsin",
+            "data": "https://cdldotguide.com/api/v1/states/wi.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/wisconsin/",
+                "cdl_schools": "https://cdldotguide.com/wisconsin/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/wisconsin/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/wisconsin/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 123,
+                "clinics_occupational_medicine": 46,
+                "clinics_nppes": 123,
+                "network_locations_dot_offered": 0,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 43,
+                "clinic_city_pages": 13,
+                "cdl_training_locations": 81,
+                "cdl_training_in_person": 70,
+                "cdl_training_traveling": 11,
+                "cdl_training_private_enrollment_only": 860,
+                "school_cities": 49,
+                "school_city_pages": 3
+            },
+            "has_checked_rules": true
+        },
+        {
+            "code": "WY",
+            "name": "Wyoming",
+            "slug": "wyoming",
+            "data": "https://cdldotguide.com/api/v1/states/wy.json",
+            "pages": {
+                "hub": "https://cdldotguide.com/wyoming/",
+                "cdl_schools": "https://cdldotguide.com/wyoming/cdl-schools/",
+                "dot_physical": "https://cdldotguide.com/wyoming/dot-physical/",
+                "medical_card_rules": "https://cdldotguide.com/wyoming/medical-card-rules/"
+            },
+            "counts": {
+                "clinics": 63,
+                "clinics_occupational_medicine": 11,
+                "clinics_nppes": 62,
+                "network_locations_dot_offered": 1,
+                "network_locations_unconfirmed": 0,
+                "clinic_cities": 22,
+                "clinic_city_pages": 6,
+                "cdl_training_locations": 37,
+                "cdl_training_in_person": 26,
+                "cdl_training_traveling": 11,
+                "cdl_training_private_enrollment_only": 231,
+                "school_cities": 14,
+                "school_city_pages": 2
+            },
+            "has_checked_rules": true
+        }
+    ]
+}

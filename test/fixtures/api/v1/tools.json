@@ -1,0 +1,656 @@
+{
+    "meta": {
+        "api": "CDL Waypoint data API",
+        "version": "1.0.0",
+        "url": "https://cdldotguide.com/api/v1/tools.json",
+        "page": "https://cdldotguide.com/tools/",
+        "data_as_of": "2026-11-26",
+        "terms": {
+            "url": "https://cdldotguide.com/terms/",
+            "sources": "https://cdldotguide.com/sources/",
+            "attribution": "Name CDL Waypoint and the original source of each record (see `sources` in https://cdldotguide.com/api/v1/index.json).",
+            "licence": "The government source data is not subject to copyright (see each source). No licence has been chosen yet for the compiled data set as a whole; reading and quoting with attribution is welcome.",
+            "notes": [
+                "Listings come from public government data and can be out of date: check any provider with the official registry before you pay or travel.",
+                "Clinic listings do not confirm DOT certification: only an examiner on the FMCSA National Registry can do a DOT physical (https://nationalregistry.fmcsa.dot.gov/search-medical-examiners).",
+                "Do not use the data to send unsolicited bulk messages to listed providers."
+            ]
+        }
+    },
+    "note": "Each tool runs in the browser on its page. Browsers with WebMCP get the same tools registered on those pages; the result is the text the page shows.",
+    "national_figures": {
+        "school_class_a_median_usd": 4939,
+        "dot_physical_median_usd": 125,
+        "tsa_hazmat_fee_usd": 88.25,
+        "page": "https://cdldotguide.com/cost/"
+    },
+    "tools": [
+        {
+            "name": "which_cdl_license",
+            "title": "Which CDL do I need?",
+            "page": "https://cdldotguide.com/tools/which-cdl-license/",
+            "description": "License class (A, B, C or none) and endorsements (T, P, N, H, S) a vehicle and load need under the federal CDL rules. Your state may add its own rules.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "vehicle_gvwr_lb"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "vehicle_gvwr_lb": {
+                        "type": "number",
+                        "minimum": 1,
+                        "description": "Gross vehicle weight rating of the truck or bus, pounds."
+                    },
+                    "towed_gvwr_lb": {
+                        "type": "number",
+                        "minimum": 0,
+                        "default": 0,
+                        "description": "Gross vehicle weight rating of what is towed, pounds; 0 if nothing."
+                    },
+                    "occupants": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "default": 2,
+                        "description": "How many people the vehicle is designed to carry, driver included."
+                    },
+                    "hazmat_placarded": {
+                        "type": "boolean",
+                        "description": "Hazardous materials that need placards.",
+                        "default": false
+                    },
+                    "tank_vehicle": {
+                        "type": "boolean",
+                        "description": "A tank vehicle for liquid or gas, 1,000 gallons or more in total.",
+                        "default": false
+                    },
+                    "double_or_triple_trailers": {
+                        "type": "boolean",
+                        "description": "Double or triple trailers.",
+                        "default": false
+                    },
+                    "school_bus": {
+                        "type": "boolean",
+                        "description": "A school bus.",
+                        "default": false
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "49 CFR 383.91(a)",
+                    "url": "https://www.ecfr.gov/current/title-49/section-383.91"
+                },
+                {
+                    "label": "49 CFR 383.93",
+                    "url": "https://www.ecfr.gov/current/title-49/section-383.93"
+                },
+                {
+                    "label": "49 CFR 383.5",
+                    "url": "https://www.ecfr.gov/current/title-49/section-383.5"
+                }
+            ]
+        },
+        {
+            "name": "hours_of_service",
+            "title": "Hours of service calculator",
+            "page": "https://cdldotguide.com/tools/hours-of-service/",
+            "description": "Driving time left today for a property-carrying truck driver under the federal 11-hour, 14-hour, 30-minute break and 60/70-hour rules, and when the 14-hour window closes.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "on_duty_start"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "on_duty_start": {
+                        "type": "string",
+                        "enum": [
+                            "00:00",
+                            "00:30",
+                            "01:00",
+                            "01:30",
+                            "02:00",
+                            "02:30",
+                            "03:00",
+                            "03:30",
+                            "04:00",
+                            "04:30",
+                            "05:00",
+                            "05:30",
+                            "06:00",
+                            "06:30",
+                            "07:00",
+                            "07:30",
+                            "08:00",
+                            "08:30",
+                            "09:00",
+                            "09:30",
+                            "10:00",
+                            "10:30",
+                            "11:00",
+                            "11:30",
+                            "12:00",
+                            "12:30",
+                            "13:00",
+                            "13:30",
+                            "14:00",
+                            "14:30",
+                            "15:00",
+                            "15:30",
+                            "16:00",
+                            "16:30",
+                            "17:00",
+                            "17:30",
+                            "18:00",
+                            "18:30",
+                            "19:00",
+                            "19:30",
+                            "20:00",
+                            "20:30",
+                            "21:00",
+                            "21:30",
+                            "22:00",
+                            "22:30",
+                            "23:00",
+                            "23:30"
+                        ],
+                        "description": "When the driver came on duty after 10 hours off, 24-hour HH:MM on the half hour."
+                    },
+                    "current_time": {
+                        "type": "string",
+                        "enum": [
+                            "00:00",
+                            "00:30",
+                            "01:00",
+                            "01:30",
+                            "02:00",
+                            "02:30",
+                            "03:00",
+                            "03:30",
+                            "04:00",
+                            "04:30",
+                            "05:00",
+                            "05:30",
+                            "06:00",
+                            "06:30",
+                            "07:00",
+                            "07:30",
+                            "08:00",
+                            "08:30",
+                            "09:00",
+                            "09:30",
+                            "10:00",
+                            "10:30",
+                            "11:00",
+                            "11:30",
+                            "12:00",
+                            "12:30",
+                            "13:00",
+                            "13:30",
+                            "14:00",
+                            "14:30",
+                            "15:00",
+                            "15:30",
+                            "16:00",
+                            "16:30",
+                            "17:00",
+                            "17:30",
+                            "18:00",
+                            "18:30",
+                            "19:00",
+                            "19:30",
+                            "20:00",
+                            "20:30",
+                            "21:00",
+                            "21:30",
+                            "22:00",
+                            "22:30",
+                            "23:00",
+                            "23:30"
+                        ],
+                        "description": "Time now, 24-hour HH:MM on the half hour. Default: the half hour the page opened in."
+                    },
+                    "hours_driven": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 11,
+                        "multipleOf": 0.25,
+                        "default": 0,
+                        "description": "Hours driven since coming on duty."
+                    },
+                    "driving_hours_since_break": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 11,
+                        "multipleOf": 0.25,
+                        "default": 0,
+                        "description": "Driving hours since the last 30-minute break."
+                    },
+                    "cycle": {
+                        "type": "integer",
+                        "enum": [
+                            70,
+                            60
+                        ],
+                        "default": 70,
+                        "description": "70 hours in 8 days (carrier runs every day) or 60 hours in 7 days."
+                    },
+                    "cycle_hours_used": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 70,
+                        "multipleOf": 0.25,
+                        "default": 0,
+                        "description": "On-duty hours already used in the cycle, today included."
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "49 CFR 395.3",
+                    "url": "https://www.ecfr.gov/current/title-49/section-395.3"
+                }
+            ]
+        },
+        {
+            "name": "bridge_formula",
+            "title": "Bridge formula calculator",
+            "page": "https://cdldotguide.com/tools/bridge-formula/",
+            "description": "Maximum legal weight on a group of axles on the Interstate from the federal bridge formula W = 500 (LN/(N-1) + 12N + 36), capped at 80,000 lb gross.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "axles",
+                    "length_ft"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "axles": {
+                        "type": "integer",
+                        "minimum": 2,
+                        "maximum": 9,
+                        "description": "Number of axles in the group."
+                    },
+                    "length_ft": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 120,
+                        "description": "Distance from the first to the last axle of the group, feet."
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "23 CFR 658.17",
+                    "url": "https://www.ecfr.gov/current/title-23/section-658.17"
+                }
+            ]
+        },
+        {
+            "name": "medical_card_expiration",
+            "title": "Medical card expiration calculator",
+            "page": "https://cdldotguide.com/tools/medical-card-expiration/",
+            "description": "Estimated expiry of a DOT medical examiner's certificate from the exam date and the period on the certificate, days left and when to book the next exam. The date printed on the certificate is the one that counts.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "exam_date"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "exam_date": {
+                        "type": "string",
+                        "format": "date",
+                        "description": "Exam date, YYYY-MM-DD, between 2020-01-01 and 2027-12-31."
+                    },
+                    "certificate_months": {
+                        "type": "integer",
+                        "enum": [
+                            24,
+                            12,
+                            6,
+                            3,
+                            1
+                        ],
+                        "default": 24,
+                        "description": "Period on the certificate in months; 24 is the maximum."
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "49 CFR 391.45",
+                    "url": "https://www.ecfr.gov/current/title-49/section-391.45"
+                }
+            ]
+        },
+        {
+            "name": "cdl_cost_estimate",
+            "title": "CDL cost estimator",
+            "page": "https://cdldotguide.com/tools/cdl-cost-estimator/",
+            "description": "What a first Class A CDL costs in a state: the state's published permit, license and test fees, a school price (yours or the published median) and the median published DOT physical price.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "state"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "state": {
+                        "type": "string",
+                        "enum": [
+                            "AK",
+                            "AL",
+                            "AR",
+                            "AZ",
+                            "CA",
+                            "CO",
+                            "CT",
+                            "DC",
+                            "DE",
+                            "FL",
+                            "GA",
+                            "HI",
+                            "IA",
+                            "ID",
+                            "IL",
+                            "IN",
+                            "KS",
+                            "KY",
+                            "LA",
+                            "MA",
+                            "MD",
+                            "ME",
+                            "MI",
+                            "MN",
+                            "MO",
+                            "MS",
+                            "MT",
+                            "NC",
+                            "ND",
+                            "NE",
+                            "NH",
+                            "NJ",
+                            "NM",
+                            "NV",
+                            "NY",
+                            "OH",
+                            "OK",
+                            "OR",
+                            "PA",
+                            "RI",
+                            "SC",
+                            "SD",
+                            "TN",
+                            "TX",
+                            "UT",
+                            "VA",
+                            "VT",
+                            "WA",
+                            "WI",
+                            "WV",
+                            "WY"
+                        ],
+                        "description": "Two-letter state code (DC included)."
+                    },
+                    "school_price_usd": {
+                        "type": "number",
+                        "minimum": 0,
+                        "description": "Price of your CDL school in dollars; leave out for the typical price."
+                    },
+                    "hazmat": {
+                        "type": "boolean",
+                        "description": "Add the hazmat endorsement (TSA security threat assessment fee).",
+                        "default": false
+                    }
+                }
+            },
+            "rules": []
+        },
+        {
+            "name": "eldt_requirement",
+            "title": "Do I need ELDT?",
+            "page": "https://cdldotguide.com/tools/eldt-requirement/",
+            "description": "Whether entry-level driver training from a registered provider is required before the CDL skills test or a first P, S or H endorsement.",
+            "input_schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "first_class_a_or_b": {
+                        "type": "boolean",
+                        "description": "This is the first Class A or Class B CDL.",
+                        "default": false
+                    },
+                    "upgrade_b_to_a": {
+                        "type": "boolean",
+                        "description": "Upgrading from Class B to Class A.",
+                        "default": false
+                    },
+                    "first_p_s_h_endorsement": {
+                        "type": "boolean",
+                        "description": "This is the first passenger (P), school bus (S) or hazmat (H) endorsement.",
+                        "default": false
+                    },
+                    "issued_before_2022_02_07": {
+                        "type": "boolean",
+                        "description": "That license or endorsement was already issued before February 7, 2022.",
+                        "default": false
+                    },
+                    "permit_before_2022_02_07": {
+                        "type": "boolean",
+                        "description": "The learner's permit dates from before February 7, 2022 and the CDL will be issued before it (or its renewal) runs out.",
+                        "default": false
+                    },
+                    "military_383_77": {
+                        "type": "boolean",
+                        "description": "Military personnel with military CMV experience who meet 49 CFR 383.77.",
+                        "default": false
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "49 CFR 380.603",
+                    "url": "https://www.ecfr.gov/current/title-49/section-380.603"
+                },
+                {
+                    "label": "49 CFR 383.77",
+                    "url": "https://www.ecfr.gov/current/title-49/section-383.77"
+                }
+            ]
+        },
+        {
+            "name": "cycle_recap",
+            "title": "70-hour recap calculator",
+            "page": "https://cdldotguide.com/tools/70-hour-recap/",
+            "description": "Hours left in the 60-hour/7-day or 70-hour/8-day cycle and the hours that come back tomorrow, from on-duty hours per day.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "on_duty_hours_by_day"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "cycle": {
+                        "type": "integer",
+                        "enum": [
+                            70,
+                            60
+                        ],
+                        "default": 70,
+                        "description": "70 hours in 8 days or 60 hours in 7 days."
+                    },
+                    "on_duty_hours_by_day": {
+                        "type": "array",
+                        "minItems": 1,
+                        "maxItems": 8,
+                        "items": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 24,
+                            "multipleOf": 0.25
+                        },
+                        "description": "On-duty hours (driving plus on duty not driving) per day: today so far first, then yesterday, 2 days ago and so on, up to 7 days ago. Days before a 34-hour restart count as 0."
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "49 CFR 395.3",
+                    "url": "https://www.ecfr.gov/current/title-49/section-395.3"
+                }
+            ]
+        },
+        {
+            "name": "self_certification_category",
+            "title": "Self-certification finder",
+            "page": "https://cdldotguide.com/tools/self-certification/",
+            "description": "Which of the four CDL self-certification categories applies (NI, EI, NA or EA) and what it means for the medical certificate.",
+            "input_schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                    "interstate": {
+                        "type": "boolean",
+                        "description": "Drives across state lines or hauls cargo that is on an interstate trip.",
+                        "default": false
+                    },
+                    "excepted": {
+                        "type": "boolean",
+                        "description": "All of the driving is in an activity the federal rules except (49 CFR 390.3(f), 391.2).",
+                        "default": false
+                    }
+                }
+            },
+            "rules": [
+                {
+                    "label": "49 CFR 383.71(b)",
+                    "url": "https://www.ecfr.gov/current/title-49/section-383.71"
+                },
+                {
+                    "label": "49 CFR 390.3",
+                    "url": "https://www.ecfr.gov/current/title-49/section-390.3"
+                },
+                {
+                    "label": "49 CFR 391.2",
+                    "url": "https://www.ecfr.gov/current/title-49/section-391.2"
+                }
+            ]
+        },
+        {
+            "name": "trip_fuel_cost",
+            "title": "Trip fuel cost calculator",
+            "page": "https://cdldotguide.com/tools/trip-fuel-cost/",
+            "description": "Gallons, fuel cost and cost per mile for a load, and what remains after fuel at a rate per mile.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "miles",
+                    "mpg",
+                    "diesel_price_usd"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "miles": {
+                        "type": "number",
+                        "minimum": 1,
+                        "description": "Trip miles."
+                    },
+                    "mpg": {
+                        "type": "number",
+                        "minimum": 1,
+                        "description": "Miles per gallon of the truck."
+                    },
+                    "diesel_price_usd": {
+                        "type": "number",
+                        "minimum": 0.5,
+                        "description": "Diesel price per gallon, dollars."
+                    },
+                    "rate_per_mile_usd": {
+                        "type": "number",
+                        "minimum": 0,
+                        "description": "Pay or rate per mile, dollars (optional)."
+                    }
+                }
+            },
+            "rules": []
+        },
+        {
+            "name": "find_near_zip",
+            "title": "CDL school and DOT physical finder",
+            "page": "https://cdldotguide.com/find/",
+            "description": "Public CDL school locations or DOT physical clinics within a distance of a U.S. ZIP code, nearest first, with published prices where a school publishes one. Distances are straight-line miles between ZIP code centers. Clinic listings do not confirm DOT certification: check the examiner on the FMCSA National Registry.",
+            "input_schema": {
+                "type": "object",
+                "required": [
+                    "zip"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                    "what": {
+                        "type": "string",
+                        "enum": [
+                            "schools",
+                            "clinics"
+                        ],
+                        "default": "schools",
+                        "description": "CDL schools or DOT physical clinics."
+                    },
+                    "zip": {
+                        "type": "string",
+                        "pattern": "^[0-9]{5}$",
+                        "description": "Five-digit U.S. ZIP code."
+                    },
+                    "radius_miles": {
+                        "type": "integer",
+                        "enum": [
+                            10,
+                            25,
+                            50,
+                            100,
+                            250
+                        ],
+                        "default": 50,
+                        "description": "Search distance in miles."
+                    },
+                    "training_class": {
+                        "type": "string",
+                        "enum": [
+                            "A",
+                            "B",
+                            "P",
+                            "S",
+                            "H"
+                        ],
+                        "description": "Schools only: Class A, Class B, passenger (P), school bus (S) or hazmat (H) training."
+                    },
+                    "priced_only": {
+                        "type": "boolean",
+                        "description": "Schools only: only schools that publish a price.",
+                        "default": false
+                    },
+                    "clinic_type": {
+                        "type": "string",
+                        "enum": [
+                            "occupational_medicine",
+                            "network_dot_physicals"
+                        ],
+                        "description": "Clinics only: occupational medicine clinics, or network locations whose network says they offer DOT physicals."
+                    },
+                    "sort": {
+                        "type": "string",
+                        "enum": [
+                            "near",
+                            "price",
+                            "name"
+                        ],
+                        "default": "near",
+                        "description": "Nearest first, lowest published price (schools) or A to Z."
+                    }
+                }
+            },
+            "rules": []
+        }
+    ]
+}

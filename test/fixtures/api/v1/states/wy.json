@@ -1,0 +1,570 @@
+{
+    "meta": {
+        "api": "CDL Waypoint data API",
+        "version": "1.0.0",
+        "url": "https://cdldotguide.com/api/v1/states/wy.json",
+        "page": "https://cdldotguide.com/wyoming/",
+        "data_as_of": "2026-11-11",
+        "terms": {
+            "url": "https://cdldotguide.com/terms/",
+            "sources": "https://cdldotguide.com/sources/",
+            "attribution": "Name CDL Waypoint and the original source of each record (see `sources` in https://cdldotguide.com/api/v1/index.json).",
+            "licence": "The government source data is not subject to copyright (see each source). No licence has been chosen yet for the compiled data set as a whole; reading and quoting with attribution is welcome.",
+            "notes": [
+                "Listings come from public government data and can be out of date: check any provider with the official registry before you pay or travel.",
+                "Clinic listings do not confirm DOT certification: only an examiner on the FMCSA National Registry can do a DOT physical (https://nationalregistry.fmcsa.dot.gov/search-medical-examiners).",
+                "Do not use the data to send unsolicited bulk messages to listed providers."
+            ]
+        }
+    },
+    "code": "WY",
+    "name": "Wyoming",
+    "slug": "wyoming",
+    "pages": {
+        "hub": "https://cdldotguide.com/wyoming/",
+        "cdl_schools": "https://cdldotguide.com/wyoming/cdl-schools/",
+        "dot_physical": "https://cdldotguide.com/wyoming/dot-physical/",
+        "medical_card_rules": "https://cdldotguide.com/wyoming/medical-card-rules/"
+    },
+    "counts": {
+        "clinics": 63,
+        "clinics_occupational_medicine": 11,
+        "clinics_nppes": 62,
+        "network_locations_dot_offered": 1,
+        "network_locations_unconfirmed": 0,
+        "clinic_cities": 22,
+        "clinic_city_pages": 6,
+        "cdl_training_locations": 37,
+        "cdl_training_in_person": 26,
+        "cdl_training_traveling": 11,
+        "cdl_training_private_enrollment_only": 231,
+        "school_cities": 14,
+        "school_city_pages": 2
+    },
+    "motor_vehicle_agency": {
+        "name": "Wyoming motor vehicle agency",
+        "url": "https://www.dot.state.wy.us/driverservices",
+        "source": {
+            "title": "USA.gov — State motor vehicle services",
+            "url": "https://www.usa.gov/state-motor-vehicle-services"
+        },
+        "checked": "2026-11-11"
+    },
+    "medical_card_rules": {
+        "agency": "Wyoming Department of Transportation (WYDOT), Driver Services",
+        "page": "https://cdldotguide.com/wyoming/medical-card-rules/",
+        "checked": "2026-11-25",
+        "facts": [
+            {
+                "id": "nrii",
+                "topic": "submit",
+                "text": "Effective January 1, 2026, WYDOT Driver Services no longer accepts paper DOT medical certificates. Your medical examiner sends them through FMCSA's National Registry (NRII), and they are added electronically to your driving record.",
+                "source": {
+                    "title": "WYDOT Driver Services — DOT Medical Certificate",
+                    "url": "https://dot.state.wy.us/home/driver_license_records/commercial-license/dot-medical-certificate.html"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "wait",
+                "topic": "submit",
+                "text": "Examiners have until midnight of the next calendar day to enter results. You cannot get a CLP or CDL until your certificate has arrived through NRII, so ask your examiner to enter it earlier if your office visit is sooner.",
+                "source": {
+                    "title": "WYDOT Driver Services — DOT Medical Certificate",
+                    "url": "https://dot.state.wy.us/home/driver_license_records/commercial-license/dot-medical-certificate.html"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "certreq",
+                "topic": "selfcert",
+                "text": "CDL holders who certify to NI or NA status need a DOT medical certificate. It expires no more than two years from the date issued; after that you are no longer medically qualified to drive a commercial vehicle.",
+                "source": {
+                    "title": "WYDOT Driver Services — DOT Medical Certificate",
+                    "url": "https://dot.state.wy.us/home/driver_license_records/commercial-license/dot-medical-certificate.html"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "change",
+                "topic": "selfcert",
+                "text": "You certify your type of commercial operation when you apply for, renew, upgrade, add an endorsement to or transfer a CDL. To change it later, use the Commercial Driver License Certification form from a driver exam station or the Forms page.",
+                "source": {
+                    "title": "WYDOT Driver Services — Driver Certification",
+                    "url": "https://www.dot.state.wy.us/home/driver_license_records/commercial-license/driver-certification.html"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "waiver",
+                "topic": "standards",
+                "text": "Drivers who fail 49 CFR 391.41 because of vision, hearing, diabetes or limb loss/impairment may ask Wyoming to review them for intrastate-only driving. The examiner marks the certificate \"accompanied by a waiver/exemption\" with \"Intrastate\", \"State\" or \"Wyoming\"; if approved, a K restriction is added.",
+                "source": {
+                    "title": "WYDOT Driver Services — Commercial License",
+                    "url": "https://dot.state.wy.us/home/driver_license_records/commercial-license.html"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "contact",
+                "topic": "contact",
+                "text": "CDL and DOT medical questions: 307-777-4800, option 4, Monday-Friday 8:00 AM to 5:00 PM, closed holidays.",
+                "source": {
+                    "title": "WYDOT Driver Services — Commercial License",
+                    "url": "https://dot.state.wy.us/home/driver_license_records/commercial-license.html"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "present",
+                "topic": "submit",
+                "text": "Before issuing or renewing a CDL, or at any time before your current federal medical qualification certificate expires, the department must require a current federal medical qualification certificate.",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, § 31-7-304(f)",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "downgrade",
+                "topic": "expiry",
+                "text": "If you fail to provide a current federal medical qualification certificate when the department requests it, you may be disqualified from driving a commercial motor vehicle, or the department may downgrade your CDL to a noncommercial driver's license.",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, § 31-7-305(o)",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "clp",
+                "topic": "eligibility",
+                "text": "Before applying for a CDL you must have held a commercial learner's permit in Wyoming or another state for at least 14 days.",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, § 31-7-304(g)",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "endorsements",
+                "topic": "eligibility",
+                "text": "The \"H\" (hazardous materials) and passenger endorsements are issued only to drivers who have reached age 18.",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, § 31-7-304",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                },
+                "checked": "2026-11-25"
+            }
+        ]
+    },
+    "federal_rules_page": "https://cdldotguide.com/dot-physical/",
+    "fees": {
+        "checked": "2026-11-25",
+        "page": "https://cdldotguide.com/cost/",
+        "published_online": true,
+        "summary": {
+            "clp": {
+                "label": "Learner's permit",
+                "usd": 40,
+                "as_published": "Commercial learner's permit",
+                "note": "plus the $5.00 transportation information system fee"
+            },
+            "cdl_initial": {
+                "label": "CDL license",
+                "usd": 50,
+                "as_published": "Commercial driver's license",
+                "note": "plus the $5.00 transportation information system fee under 31-7-113(g)"
+            },
+            "knowledge_test": null,
+            "skills_test": {
+                "label": "Skills test",
+                "usd": 80,
+                "as_published": "Commercial driver's license skills test conducted by the department",
+                "note": "plus the $5.00 transportation information system fee"
+            },
+            "endorsement": null,
+            "renewal": {
+                "label": "Renewal",
+                "usd": 40,
+                "as_published": "Commercial license renewal or duplicate",
+                "note": "plus the $5.00 transportation information system fee"
+            }
+        },
+        "items": [
+            {
+                "item": "cdl_initial",
+                "label": "Commercial driver's license",
+                "usd": 50,
+                "note": "plus the $5.00 transportation information system fee under 31-7-113(g)",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            },
+            {
+                "item": "clp",
+                "label": "Commercial learner's permit",
+                "usd": 40,
+                "note": "plus the $5.00 transportation information system fee",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            },
+            {
+                "item": "renewal",
+                "label": "Commercial license renewal or duplicate",
+                "usd": 40,
+                "note": "plus the $5.00 transportation information system fee",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            },
+            {
+                "item": "duplicate",
+                "label": "Commercial license renewal or duplicate",
+                "usd": 40,
+                "note": "plus the $5.00 transportation information system fee; note: WYDOT's own FAQ (dot.state.wy.us, not a .gov host) lists \"$25 - Duplicate driver license or CDL\" — confirm with WYDOT",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            },
+            {
+                "item": "skills_test",
+                "label": "Commercial driver's license skills test conducted by the department",
+                "usd": 80,
+                "note": "plus the $5.00 transportation information system fee",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            },
+            {
+                "item": "other",
+                "label": "Transportation information system fee",
+                "usd": 5,
+                "note": "added to each fee in 31-7-113(a)",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            },
+            {
+                "item": "other",
+                "label": "Reinstatement after suspension or revocation",
+                "usd": 50,
+                "note": "",
+                "source": {
+                    "title": "Wyoming Statutes Title 31, W.S. 31-7-113 — Fees",
+                    "url": "https://wyoleg.gov/statutes/compress/title31.pdf"
+                }
+            }
+        ]
+    },
+    "class_a_tuition": null,
+    "cost_estimate_inputs": {
+        "school_median_usd": null,
+        "school_prices_found": 2,
+        "tool": "https://cdldotguide.com/tools/cdl-cost-estimator/"
+    },
+    "cities": {
+        "dot_physical": [
+            {
+                "name": "Afton",
+                "slug": "afton",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-afton",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Buffalo",
+                "slug": "buffalo",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-buffalo",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Casper",
+                "slug": "casper",
+                "count": 6,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/casper/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Cheyenne",
+                "slug": "cheyenne",
+                "count": 19,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/cheyenne/",
+                "own_page": true,
+                "indexed": true
+            },
+            {
+                "name": "Evanston",
+                "slug": "evanston",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-evanston",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Gillette",
+                "slug": "gillette",
+                "count": 6,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/gillette/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Jackson",
+                "slug": "jackson",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-jackson",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Kemmerer",
+                "slug": "kemmerer",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-kemmerer",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Laramie",
+                "slug": "laramie",
+                "count": 4,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/laramie/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Lovell",
+                "slug": "lovell",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-lovell",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Moran",
+                "slug": "moran",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-moran",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Pinedale",
+                "slug": "pinedale",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-pinedale",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Powell",
+                "slug": "powell",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-powell",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Rawlins",
+                "slug": "rawlins",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-rawlins",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Riverton",
+                "slug": "riverton",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-riverton",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Rock Springs",
+                "slug": "rock-springs",
+                "count": 3,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/rock-springs/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Saratoga",
+                "slug": "saratoga",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-saratoga",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Sheridan",
+                "slug": "sheridan",
+                "count": 7,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/sheridan/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Thermopolis",
+                "slug": "thermopolis",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-thermopolis",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Torrington",
+                "slug": "torrington",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-torrington",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Yellowstone Nat'l Park",
+                "slug": "yellowstone-nat-l-park",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-yellowstone-nat-l-park",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Yellowstone National Park",
+                "slug": "yellowstone-national-park",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/dot-physical/#town-yellowstone-national-park",
+                "own_page": false,
+                "indexed": false
+            }
+        ],
+        "cdl_schools": [
+            {
+                "name": "Buffalo",
+                "slug": "buffalo",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-buffalo",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Casper",
+                "slug": "casper",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-casper",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Cheyenne",
+                "slug": "cheyenne",
+                "count": 3,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/cheyenne/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Douglas",
+                "slug": "douglas",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-douglas",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Gillette",
+                "slug": "gillette",
+                "count": 4,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/gillette/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Lander",
+                "slug": "lander",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-lander",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Laramie",
+                "slug": "laramie",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-laramie",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Newcastle",
+                "slug": "newcastle",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-newcastle",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Powell",
+                "slug": "powell",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-powell",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Rawlins",
+                "slug": "rawlins",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-rawlins",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Riverton",
+                "slug": "riverton",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-riverton",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Rock Springs",
+                "slug": "rock-springs",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-rock-springs",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Sheridan",
+                "slug": "sheridan",
+                "count": 2,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-sheridan",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Torrington",
+                "slug": "torrington",
+                "count": 1,
+                "page": "https://cdldotguide.com/wyoming/cdl-schools/#town-torrington",
+                "own_page": false,
+                "indexed": false
+            }
+        ]
+    },
+    "listings": {
+        "clinics": "https://cdldotguide.com/api/v1/states/wy/clinics.json",
+        "schools": "https://cdldotguide.com/api/v1/states/wy/schools.json"
+    }
+}

@@ -1,0 +1,510 @@
+{
+    "meta": {
+        "api": "CDL Waypoint data API",
+        "version": "1.0.0",
+        "url": "https://cdldotguide.com/api/v1/states/vt.json",
+        "page": "https://cdldotguide.com/vermont/",
+        "data_as_of": "2026-11-11",
+        "terms": {
+            "url": "https://cdldotguide.com/terms/",
+            "sources": "https://cdldotguide.com/sources/",
+            "attribution": "Name CDL Waypoint and the original source of each record (see `sources` in https://cdldotguide.com/api/v1/index.json).",
+            "licence": "The government source data is not subject to copyright (see each source). No licence has been chosen yet for the compiled data set as a whole; reading and quoting with attribution is welcome.",
+            "notes": [
+                "Listings come from public government data and can be out of date: check any provider with the official registry before you pay or travel.",
+                "Clinic listings do not confirm DOT certification: only an examiner on the FMCSA National Registry can do a DOT physical (https://nationalregistry.fmcsa.dot.gov/search-medical-examiners).",
+                "Do not use the data to send unsolicited bulk messages to listed providers."
+            ]
+        }
+    },
+    "code": "VT",
+    "name": "Vermont",
+    "slug": "vermont",
+    "pages": {
+        "hub": "https://cdldotguide.com/vermont/",
+        "cdl_schools": "https://cdldotguide.com/vermont/cdl-schools/",
+        "dot_physical": "https://cdldotguide.com/vermont/dot-physical/",
+        "medical_card_rules": "https://cdldotguide.com/vermont/medical-card-rules/"
+    },
+    "counts": {
+        "clinics": 22,
+        "clinics_occupational_medicine": 7,
+        "clinics_nppes": 22,
+        "network_locations_dot_offered": 0,
+        "network_locations_unconfirmed": 0,
+        "clinic_cities": 14,
+        "clinic_city_pages": 1,
+        "cdl_training_locations": 19,
+        "cdl_training_in_person": 13,
+        "cdl_training_traveling": 6,
+        "cdl_training_private_enrollment_only": 199,
+        "school_cities": 12,
+        "school_city_pages": 0
+    },
+    "motor_vehicle_agency": {
+        "name": "Vermont motor vehicle agency",
+        "url": "https://dmv.vermont.gov/",
+        "source": {
+            "title": "USA.gov — State motor vehicle services",
+            "url": "https://www.usa.gov/state-motor-vehicle-services"
+        },
+        "checked": "2026-11-11"
+    },
+    "medical_card_rules": {
+        "agency": "Vermont Department of Motor Vehicles (DMV)",
+        "page": "https://cdldotguide.com/vermont/medical-card-rules/",
+        "checked": "2026-11-25",
+        "facts": [
+            {
+                "id": "selfcert",
+                "topic": "selfcert",
+                "text": "If you hold or apply for a CDL, you must certify to Vermont DMV whether you drive interstate or intrastate and whether you are subject to or exempt from the medical examination requirements of 49 CFR part 391. This applies when applying for, renewing, upgrading or replacing a class A, B or C CDL.",
+                "source": {
+                    "title": "Vermont DMV — CDL Medical Requirements",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/cdl-medical-requirements"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "change",
+                "topic": "selfcert",
+                "text": "If your medical status or interstate/intrastate status changes, you must give DMV a new self-certification form and, if necessary, new medical examination documents.",
+                "source": {
+                    "title": "Vermont DMV — CDL Medical Requirements",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/cdl-medical-requirements"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "form",
+                "topic": "selfcert",
+                "text": "The self-certification form is VL-033 (CDL Medical Certification). Non-Excepted Interstate (NI) and Non-Excepted Intrastate (NA) require a current medical certificate; Excepted Interstate (EI) and Excepted Intrastate (EA) do not. The form warns that failure to comply within 30 days may result in suspension of your operating privilege.",
+                "source": {
+                    "title": "Vermont DMV — Form VL-033 CDL Medical Certification (01/25)",
+                    "url": "https://dmv.vermont.gov/sites/dmv/files/documents/VL-033-CDL_Medical.pdf"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "notdriving",
+                "topic": "selfcert",
+                "text": "Form VL-033 says you are considered excepted if you are not driving commercial motor vehicles but want to keep your CDL, or if you drive only in listed situations such as a government employee or transporting sick or injured persons.",
+                "source": {
+                    "title": "Vermont DMV — Form VL-033 CDL Medical Certification (01/25)",
+                    "url": "https://dmv.vermont.gov/sites/dmv/files/documents/VL-033-CDL_Medical.pdf"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "submit",
+                "topic": "submit",
+                "text": "Form VL-033 lists fax 802.828.2098, e-mail DMV.DriverControl@vermont.gov, or mail to Vermont DMV, Commercial Driver License Unit, 120 State St, Montpelier, VT 05603-0001. DMV also accepts updated medical certificates through its online commercial vehicles licensing contact form.",
+                "source": {
+                    "title": "Vermont DMV — Form VL-033 CDL Medical Certification (01/25)",
+                    "url": "https://dmv.vermont.gov/sites/dmv/files/documents/VL-033-CDL_Medical.pdf"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "exam",
+                "topic": "exam",
+                "text": "Drivers subject to the Federal Motor Carrier Safety Regulations must have a physical every two years, done by an examiner listed on the FMCSA National Registry of Certified Medical Examiners.",
+                "source": {
+                    "title": "Vermont DMV — CDL Medical Requirements",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/cdl-medical-requirements"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "contact",
+                "topic": "contact",
+                "text": "Vermont DMV Call Center: 802.828.2000, Monday–Friday 7:45 am – 4:00 pm (offices open at 8:45 am on the third Wednesday of each month).",
+                "source": {
+                    "title": "Vermont DMV — CDL Medical Requirements",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/cdl-medical-requirements"
+                },
+                "checked": "2026-11-25"
+            }
+        ]
+    },
+    "federal_rules_page": "https://cdldotguide.com/dot-physical/",
+    "fees": {
+        "checked": "2026-11-25",
+        "page": "https://cdldotguide.com/cost/",
+        "published_online": true,
+        "summary": {
+            "clp": {
+                "label": "Learner's permit",
+                "usd": 18,
+                "as_published": "Commercial Learner's Permit (CLP), 1 Year",
+                "note": "replacement $18.00"
+            },
+            "cdl_initial": {
+                "label": "CDL license",
+                "usd": 72,
+                "as_published": "Commercial Driver's License (CDL), 2 Years, New / Renew",
+                "note": "2 years"
+            },
+            "knowledge_test": {
+                "label": "Knowledge test",
+                "usd": 39,
+                "as_published": "CDL, Knowledge Test",
+                "note": ""
+            },
+            "skills_test": {
+                "label": "Skills test",
+                "usd": 39,
+                "as_published": "CDL, Road Test",
+                "note": ""
+            },
+            "endorsement": {
+                "label": "Endorsement",
+                "usd": 17,
+                "as_published": "CDL, Endorsement Test",
+                "note": "per endorsement test"
+            },
+            "renewal": {
+                "label": "Renewal",
+                "usd": 72,
+                "as_published": "Commercial Driver's License (CDL), 2 Years, New / Renew",
+                "note": "2 years"
+            }
+        },
+        "items": [
+            {
+                "item": "cdl_initial",
+                "label": "Commercial Driver's License (CDL), 2 Years, New / Renew",
+                "usd": 72,
+                "note": "2 years",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "cdl_initial",
+                "label": "Commercial Driver's License (CDL), 4 Years, New / Renew",
+                "usd": 108,
+                "note": "4 years",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "renewal",
+                "label": "Commercial Driver's License (CDL), 2 Years, New / Renew",
+                "usd": 72,
+                "note": "2 years",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "renewal",
+                "label": "Commercial Driver's License (CDL), 4 Years, New / Renew",
+                "usd": 108,
+                "note": "4 years",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "duplicate",
+                "label": "Commercial Driver's License (CDL), Replacement",
+                "usd": 18,
+                "note": "",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "other",
+                "label": "Enhanced CDL (ECDL), 2 Years / 4 Years, New / Renew",
+                "usd": 108,
+                "note": "2 years $108.00, 4 years $144.00; replacement $54.00",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "clp",
+                "label": "Commercial Learner's Permit (CLP), 1 Year",
+                "usd": 18,
+                "note": "replacement $18.00",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "skills_test",
+                "label": "CDL, Road Test",
+                "usd": 39,
+                "note": "",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "other",
+                "label": "CDL, Road Test (Scheduling Deposit)",
+                "usd": 29,
+                "note": "",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "other",
+                "label": "CDL, Endorsement Test",
+                "usd": 17,
+                "note": "per endorsement test",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            },
+            {
+                "item": "knowledge_test",
+                "label": "CDL, Knowledge Test",
+                "usd": 39,
+                "note": "",
+                "source": {
+                    "title": "Vermont DMV — CDL Fees (page dated October 20, 2026)",
+                    "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/commercial-drivers-license-cdl/fees"
+                }
+            }
+        ]
+    },
+    "class_a_tuition": null,
+    "cost_estimate_inputs": {
+        "school_median_usd": null,
+        "school_prices_found": 2,
+        "tool": "https://cdldotguide.com/tools/cdl-cost-estimator/"
+    },
+    "cities": {
+        "dot_physical": [
+            {
+                "name": "Barre",
+                "slug": "barre",
+                "count": 2,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-barre",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Bennington",
+                "slug": "bennington",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-bennington",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Berlin",
+                "slug": "berlin",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-berlin",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Essex",
+                "slug": "essex",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-essex",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Essex Junction",
+                "slug": "essex-junction",
+                "count": 2,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-essex-junction",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Killington",
+                "slug": "killington",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-killington",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Middlebury",
+                "slug": "middlebury",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-middlebury",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Newport",
+                "slug": "newport",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-newport",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Rutland",
+                "slug": "rutland",
+                "count": 2,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-rutland",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Saint Albans",
+                "slug": "saint-albans",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-saint-albans",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Shelburne",
+                "slug": "shelburne",
+                "count": 2,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-shelburne",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "South Burlington",
+                "slug": "south-burlington",
+                "count": 5,
+                "page": "https://cdldotguide.com/vermont/dot-physical/south-burlington/",
+                "own_page": true,
+                "indexed": false
+            },
+            {
+                "name": "Stowe",
+                "slug": "stowe",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-stowe",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "West Dover",
+                "slug": "west-dover",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/dot-physical/#town-west-dover",
+                "own_page": false,
+                "indexed": false
+            }
+        ],
+        "cdl_schools": [
+            {
+                "name": "Barre",
+                "slug": "barre",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-barre",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Bennington",
+                "slug": "bennington",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-bennington",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Berlin",
+                "slug": "berlin",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-berlin",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Chester",
+                "slug": "chester",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-chester",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Hardwick",
+                "slug": "hardwick",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-hardwick",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Irasburg",
+                "slug": "irasburg",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-irasburg",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Jericho",
+                "slug": "jericho",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-jericho",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Milton",
+                "slug": "milton",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-milton",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Morrisville",
+                "slug": "morrisville",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-morrisville",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Newport",
+                "slug": "newport",
+                "count": 2,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-newport",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "Rutland",
+                "slug": "rutland",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-rutland",
+                "own_page": false,
+                "indexed": false
+            },
+            {
+                "name": "West Rutland",
+                "slug": "west-rutland",
+                "count": 1,
+                "page": "https://cdldotguide.com/vermont/cdl-schools/#town-west-rutland",
+                "own_page": false,
+                "indexed": false
+            }
+        ]
+    },
+    "listings": {
+        "clinics": "https://cdldotguide.com/api/v1/states/vt/clinics.json",
+        "schools": "https://cdldotguide.com/api/v1/states/vt/schools.json"
+    }
+}

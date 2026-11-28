@@ -1,0 +1,120 @@
+{
+    "meta": {
+        "api": "CDL Waypoint data API",
+        "version": "1.0.0",
+        "url": "https://cdldotguide.com/api/v1/index.json",
+        "page": "https://cdldotguide.com/developers/",
+        "data_as_of": "2026-11-26",
+        "terms": {
+            "url": "https://cdldotguide.com/terms/",
+            "sources": "https://cdldotguide.com/sources/",
+            "attribution": "Name CDL Waypoint and the original source of each record (see `sources` in https://cdldotguide.com/api/v1/index.json).",
+            "licence": "The government source data is not subject to copyright (see each source). No licence has been chosen yet for the compiled data set as a whole; reading and quoting with attribution is welcome.",
+            "notes": [
+                "Listings come from public government data and can be out of date: check any provider with the official registry before you pay or travel.",
+                "Clinic listings do not confirm DOT certification: only an examiner on the FMCSA National Registry can do a DOT physical (https://nationalregistry.fmcsa.dot.gov/search-medical-examiners).",
+                "Do not use the data to send unsolicited bulk messages to listed providers."
+            ]
+        }
+    },
+    "description": "Read-only JSON files with the data behind https://cdldotguide.com/: clinics for the DOT physical, public CDL training locations, state medical card rules and fees, for 50 states and DC. Static files, rebuilt with every data update; `{state}` is the lowercase two-letter code (tx, dc).",
+    "counts": {
+        "states": 51,
+        "states_with_checked_rules": 51,
+        "clinics": 16461,
+        "network_locations_dot_offered": 205,
+        "cdl_training_locations": 5265
+    },
+    "files": [
+        {
+            "path": "states.json",
+            "what": "Every state and DC with its counts and links.",
+            "url": "https://cdldotguide.com/api/v1/states.json"
+        },
+        {
+            "path": "states/{state}.json",
+            "what": "One state: counts, motor vehicle agency, medical card rules with sources, published fees, published Class A tuition, cities with their pages.",
+            "url": "https://cdldotguide.com/api/v1/states/{state}.json"
+        },
+        {
+            "path": "states/{state}/clinics.json",
+            "what": "Clinics of the state by city, as the state and city pages list them.",
+            "url": "https://cdldotguide.com/api/v1/states/{state}/clinics.json"
+        },
+        {
+            "path": "states/{state}/schools.json",
+            "what": "Public CDL training locations of the state by city, plus traveling trainers.",
+            "url": "https://cdldotguide.com/api/v1/states/{state}/schools.json"
+        },
+        {
+            "path": "tools.json",
+            "what": "The calculators and the finder: inputs as JSON Schema and the federal rules they apply.",
+            "url": "https://cdldotguide.com/api/v1/tools.json"
+        },
+        {
+            "path": "openapi.json",
+            "what": "OpenAPI 3.1 description of these files.",
+            "url": "https://cdldotguide.com/api/v1/openapi.json"
+        }
+    ],
+    "openapi": "https://cdldotguide.com/api/v1/openapi.json",
+    "catalog": "https://cdldotguide.com/.well-known/api-catalog",
+    "sources": [
+        {
+            "id": "tpr",
+            "name": "FMCSA Training Provider Registry — Download all Training Locations",
+            "url": "https://tpr.fmcsa.dot.gov/Search",
+            "as_of": "2026-11-11",
+            "licence": "U.S. Government work, not subject to copyright (17 U.S.C. 105)"
+        },
+        {
+            "id": "nppes",
+            "name": "CMS National Plan and Provider Enumeration System (NPPES) — monthly data dissemination file",
+            "url": "https://download.cms.gov/nppes/NPI_Files.html",
+            "as_of": "2026-11-02",
+            "licence": "Public data released by CMS under the HIPAA administrative simplification rules (FOIA-disclosable)"
+        },
+        {
+            "id": "networks",
+            "name": "Location pages of clinic networks (address, phone, hours) and the network's own statement on DOT physicals",
+            "url": "https://cdldotguide.com/sources/",
+            "as_of": "2026-11-11",
+            "licence": "Facts only; every location links its page on the network's site."
+        },
+        {
+            "id": "state_rules",
+            "name": "State motor vehicle agency pages on CDL medical certification",
+            "url": "https://cdldotguide.com/sources/",
+            "as_of": "2026-11-26",
+            "licence": "Facts restated in our words; every fact links its official page."
+        },
+        {
+            "id": "agencies",
+            "name": "USA.gov — State motor vehicle services",
+            "url": "https://www.usa.gov/state-motor-vehicle-services",
+            "as_of": "2026-11-11",
+            "licence": "U.S. Government work (USA.gov)."
+        },
+        {
+            "id": "state_fees",
+            "name": "Fee pages of the state licensing agencies",
+            "url": "https://cdldotguide.com/cost/",
+            "as_of": "2026-11-25",
+            "licence": "Facts; every fee links its official page."
+        },
+        {
+            "id": "school_prices",
+            "name": "Prices CDL schools publish on their own sites",
+            "url": "https://cdldotguide.com/cost/",
+            "as_of": "2026-11-25",
+            "licence": "Facts as published by each school."
+        },
+        {
+            "id": "dot_physical_prices",
+            "name": "DOT physical prices clinics publish on their own sites",
+            "url": "https://cdldotguide.com/cost/",
+            "as_of": "2026-11-25",
+            "licence": "Facts as published by each clinic."
+        }
+    ]
+}

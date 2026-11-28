@@ -1,0 +1,308 @@
+{
+    "meta": {
+        "api": "CDL Waypoint data API",
+        "version": "1.0.0",
+        "url": "https://cdldotguide.com/api/v1/states/dc.json",
+        "page": "https://cdldotguide.com/district-of-columbia/",
+        "data_as_of": "2026-11-11",
+        "terms": {
+            "url": "https://cdldotguide.com/terms/",
+            "sources": "https://cdldotguide.com/sources/",
+            "attribution": "Name CDL Waypoint and the original source of each record (see `sources` in https://cdldotguide.com/api/v1/index.json).",
+            "licence": "The government source data is not subject to copyright (see each source). No licence has been chosen yet for the compiled data set as a whole; reading and quoting with attribution is welcome.",
+            "notes": [
+                "Listings come from public government data and can be out of date: check any provider with the official registry before you pay or travel.",
+                "Clinic listings do not confirm DOT certification: only an examiner on the FMCSA National Registry can do a DOT physical (https://nationalregistry.fmcsa.dot.gov/search-medical-examiners).",
+                "Do not use the data to send unsolicited bulk messages to listed providers."
+            ]
+        }
+    },
+    "code": "DC",
+    "name": "District of Columbia",
+    "slug": "district-of-columbia",
+    "pages": {
+        "hub": "https://cdldotguide.com/district-of-columbia/",
+        "cdl_schools": "https://cdldotguide.com/district-of-columbia/cdl-schools/",
+        "dot_physical": "https://cdldotguide.com/district-of-columbia/dot-physical/",
+        "medical_card_rules": "https://cdldotguide.com/district-of-columbia/medical-card-rules/"
+    },
+    "counts": {
+        "clinics": 29,
+        "clinics_occupational_medicine": 3,
+        "clinics_nppes": 29,
+        "network_locations_dot_offered": 0,
+        "network_locations_unconfirmed": 0,
+        "clinic_cities": 1,
+        "clinic_city_pages": 1,
+        "cdl_training_locations": 14,
+        "cdl_training_in_person": 3,
+        "cdl_training_traveling": 11,
+        "cdl_training_private_enrollment_only": 16,
+        "school_cities": 1,
+        "school_city_pages": 1
+    },
+    "motor_vehicle_agency": {
+        "name": "District of Columbia motor vehicle agency",
+        "url": "https://dmv.dc.gov/",
+        "source": {
+            "title": "USA.gov — State motor vehicle services",
+            "url": "https://www.usa.gov/state-motor-vehicle-services"
+        },
+        "checked": "2026-11-11"
+    },
+    "medical_card_rules": {
+        "agency": "District of Columbia Department of Motor Vehicles (DC DMV)",
+        "page": "https://cdldotguide.com/district-of-columbia/medical-card-rules/",
+        "checked": "2026-11-25",
+        "facts": [
+            {
+                "id": "nrii",
+                "topic": "submit",
+                "text": "Since Monday, June 23, 2025, certified medical examiners must submit all CMV driver exam results electronically through FMCSA's National Registry (NR-II). DC DMV stopped accepting DOT medical cards from drivers after June 22, 2025.",
+                "source": {
+                    "title": "DC DMV — CDL Eligibility and Documentation",
+                    "url": "https://dmv.dc.gov/service/cdl-eligibility-and-documentation"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "notify",
+                "topic": "submit",
+                "text": "Your driver record contains your medical information, and DC DMV sends you a notification any time your medical information is updated.",
+                "source": {
+                    "title": "DC DMV — CDL Eligibility and Documentation",
+                    "url": "https://dmv.dc.gov/service/cdl-eligibility-and-documentation"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "intrastate",
+                "topic": "eligibility",
+                "text": "DC offers an intrastate CDL for driving CMVs only within the District. You must be at least 18, hold a valid non-commercial license, have at least 2 years of driving experience and a good driving history; H, N, P, S and T endorsements are not available on it.",
+                "source": {
+                    "title": "DC DMV — Obtain an Intrastate CDL",
+                    "url": "https://dmv.dc.gov/service/obtain-intrastate-cdl"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "eldt",
+                "topic": "training",
+                "text": "Since February 7, 2022, Entry-Level Driver Training is required before the skills test for a first Class A or B CDL, an upgrade from B to A, or a first S, P or H endorsement (for H, before the knowledge test).",
+                "source": {
+                    "title": "DC DMV — CDL Eligibility and Documentation",
+                    "url": "https://dmv.dc.gov/service/cdl-eligibility-and-documentation"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "htat",
+                "topic": "training",
+                "text": "DC law (DCMR Title 18, Section 1303) requires new CLP applicants and drivers converting an out-of-state CDL to complete a roughly 15-minute online Human Trafficking Awareness training first.",
+                "source": {
+                    "title": "DC DMV — CDL Eligibility and Documentation",
+                    "url": "https://dmv.dc.gov/service/cdl-eligibility-and-documentation"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "nondomiciled",
+                "topic": "eligibility",
+                "text": "Under the FMCSA final rule effective March 16, 2026, a non-domiciled CLP or CDL is limited to H-2A, H-2B and E-2 nonimmigrant statuses, requires an unexpired foreign passport and valid immigration documents presented in person, and is valid for at most one year. Employment Authorization Documents are no longer accepted for it.",
+                "source": {
+                    "title": "DC DMV — CDL Eligibility and Documentation",
+                    "url": "https://dmv.dc.gov/service/cdl-eligibility-and-documentation"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "renewal",
+                "topic": "expiry",
+                "text": "A DC CDL is valid for eight years and can be renewed 6 months before it expires, at the Deanwood Commercial Driver License Center. If it has been expired more than 60 calendar days, you must pass the knowledge and road skills tests again.",
+                "source": {
+                    "title": "DC DMV — Renew a CDL",
+                    "url": "https://dmv.dc.gov/service/renew-cdl"
+                },
+                "checked": "2026-11-25"
+            },
+            {
+                "id": "contact",
+                "topic": "contact",
+                "text": "DC DMV phone: (202) 737-4404; questions can also be sent through the \"Ask the DMV a Question\" form on the DMV website.",
+                "source": {
+                    "title": "DC DMV — Commercial Driver License",
+                    "url": "https://dmv.dc.gov/service/commercial-driver-license"
+                },
+                "checked": "2026-11-25"
+            }
+        ]
+    },
+    "federal_rules_page": "https://cdldotguide.com/dot-physical/",
+    "fees": {
+        "checked": "2026-11-25",
+        "page": "https://cdldotguide.com/cost/",
+        "published_online": true,
+        "summary": {
+            "clp": {
+                "label": "Learner's permit",
+                "usd": 78,
+                "as_published": "Commercial Driver Learner Permit",
+                "note": ""
+            },
+            "cdl_initial": {
+                "label": "CDL license",
+                "usd": 117,
+                "as_published": "Commercial Driver License (First-Time and Renewal)",
+                "note": ""
+            },
+            "knowledge_test": {
+                "label": "Knowledge test",
+                "usd": 10,
+                "as_published": "Commercial Driver License Knowledge Test",
+                "note": "per test"
+            },
+            "skills_test": {
+                "label": "Skills test",
+                "usd": 10,
+                "as_published": "Commercial Driver License Road Skills Test",
+                "note": ""
+            },
+            "endorsement": {
+                "label": "Endorsement",
+                "usd": 20,
+                "as_published": "Commercial Driver License Endorsement",
+                "note": "per endorsement as listed"
+            },
+            "renewal": {
+                "label": "Renewal",
+                "usd": 117,
+                "as_published": "Commercial Driver License (First-Time and Renewal)",
+                "note": ""
+            }
+        },
+        "items": [
+            {
+                "item": "clp",
+                "label": "Commercial Driver Learner Permit",
+                "usd": 78,
+                "note": "",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "cdl_initial",
+                "label": "Commercial Driver License (First-Time and Renewal)",
+                "usd": 117,
+                "note": "",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "renewal",
+                "label": "Commercial Driver License (First-Time and Renewal)",
+                "usd": 117,
+                "note": "",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "other",
+                "label": "Commercial Driver License Downgrade",
+                "usd": 20,
+                "note": "",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "duplicate",
+                "label": "Commercial Driver License Duplicate",
+                "usd": 20,
+                "note": "",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "other",
+                "label": "Commercial Driver License Endorsement",
+                "usd": 20,
+                "note": "per endorsement as listed",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "knowledge_test",
+                "label": "Commercial Driver License Knowledge Test",
+                "usd": 10,
+                "note": "per test",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "skills_test",
+                "label": "Commercial Driver License Road Skills Test",
+                "usd": 10,
+                "note": "",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            },
+            {
+                "item": "other",
+                "label": "Road Test Cancellation",
+                "usd": 30,
+                "note": "charged for failure to cancel a scheduled road test at least 48 hours ahead; listed in the general fee table (not CDL-specific)",
+                "source": {
+                    "title": "DC DMV — Driver License Fees",
+                    "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"
+                }
+            }
+        ]
+    },
+    "class_a_tuition": null,
+    "cost_estimate_inputs": {
+        "school_median_usd": null,
+        "school_prices_found": 0,
+        "tool": "https://cdldotguide.com/tools/cdl-cost-estimator/"
+    },
+    "cities": {
+        "dot_physical": [
+            {
+                "name": "Washington",
+                "slug": "washington",
+                "count": 29,
+                "page": "https://cdldotguide.com/district-of-columbia/dot-physical/washington/",
+                "own_page": true,
+                "indexed": true
+            }
+        ],
+        "cdl_schools": [
+            {
+                "name": "Washington",
+                "slug": "washington",
+                "count": 3,
+                "page": "https://cdldotguide.com/district-of-columbia/cdl-schools/washington/",
+                "own_page": true,
+                "indexed": false
+            }
+        ]
+    },
+    "listings": {
+        "clinics": "https://cdldotguide.com/api/v1/states/dc/clinics.json",
+        "schools": "https://cdldotguide.com/api/v1/states/dc/schools.json"
+    }
+}
