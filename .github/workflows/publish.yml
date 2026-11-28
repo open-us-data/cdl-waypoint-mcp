@@ -1,0 +1,68 @@
+name: Release to MCP Registry
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    env:
+      IMAGE: ghcr.io/open-us-data/cdl-waypoint-mcp
+      PUBLISHER_VERSION: v1.8.1
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+
+      - name: Check that tag and versions agree
+        run: |
+          set -euo pipefail
+          v_server=$(jq -r .version server.json)
+          v_pkg=$(jq -r .version package.json)
+          v_image=$(jq -r '.packages[0].identifier' server.json | sed 's/.*://')
+          echo "server.json=$v_server package.json=$v_pkg image=$v_image ref=$GITHUB_REF_NAME"
+          test "$v_server" = "$v_pkg"
+          test "$v_server" = "$v_image"
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then test "v$v_server" = "$GITHUB_REF_NAME"; fi
+          echo "VERSION=$v_server" >> "$GITHUB_ENV"
+
+      - name: Install and run offline tests
+        run: |
+          npm ci
+          sh scripts/test.sh
+
+      - name: Build and push the container image
+        run: |
+          set -euo pipefail
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker build -t "$IMAGE:$VERSION" -t "$IMAGE:latest" .
+          docker push "$IMAGE:$VERSION"
+          docker push "$IMAGE:latest"
+
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Fetch mcp-publisher and verify its signature
+        run: |
+          set -euo pipefail
+          tarball=mcp-publisher_linux_amd64.tar.gz
+          url="https://github.com/modelcontextprotocol/registry/releases/download/$PUBLISHER_VERSION"
+          curl -fLsS -o "$tarball" "$url/$tarball"
+          curl -fLsS -o "$tarball.sigstore.json" "$url/$tarball.sigstore.json"
+          cosign verify-blob --bundle "$tarball.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/$PUBLISHER_VERSION" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$tarball"
+          tar xzf "$tarball" mcp-publisher
+
+      - name: Publish server.json
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
