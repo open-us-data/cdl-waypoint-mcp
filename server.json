@@ -11,10 +11,8 @@
   },
   "packages": [
     {
-      "registryType": "npm",
-      "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "cdl-waypoint-mcp",
-      "version": "0.1.0",
+      "registryType": "oci",
+      "identifier": "ghcr.io/open-us-data/cdl-waypoint-mcp:0.1.0",
       "transport": {
         "type": "stdio"
       },

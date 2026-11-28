@@ -29,6 +29,10 @@ Data dates: `meta.data_as_of` of the file, `checked` dates of rules and fees, an
 
 The HTTP mode creates a fresh `McpServer` per request but shares one `CdlApi`, so the cache works across requests.
 
+## Release
+
+`server.json` points the MCP Registry at the OCI image `ghcr.io/open-us-data/cdl-waypoint-mcp:<version>`; the `Dockerfile` label `io.modelcontextprotocol.server.name` proves ownership. On a `v<version>` tag, `.github/workflows/publish.yml` checks that tag, `package.json` and `server.json` agree, runs the offline tests, pushes the image to GHCR and publishes `server.json` with `mcp-publisher login github-oidc`.
+
 ## Reuse for a sibling server
 
 `src/lib/` and `test/support/` know nothing about CDL Waypoint. A server for another static JSON API can copy them unchanged and add its own `src/<site>/` folder with `api.js`, `tools.js`, `resources.js` and `format.js`.

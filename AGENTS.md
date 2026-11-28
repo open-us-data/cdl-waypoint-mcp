@@ -13,6 +13,7 @@ Read first: `ARCHITECTURE.md` (how it is built) and `DECISIONS.md` (settled choi
 | Tests + live smoke test | `scripts/test.sh --live` |
 | Run over stdio | `node bin/cdl-waypoint-mcp.js` |
 | Run over HTTP | `node bin/cdl-waypoint-mcp.js --http --port 3000` |
+| Release | bump `version` in `package.json` and `server.json` (both places, incl. the image tag), commit, push tag `v<version>` |
 | Re-record fixtures | `npm run record-fixtures` (12 requests, one per second) |
 
 ## Rules
