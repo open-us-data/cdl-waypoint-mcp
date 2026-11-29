@@ -1,5 +1,7 @@
 # cdl-waypoint-mcp
 
+[![CDL Waypoint MCP server](https://glama.ai/mcp/servers/open-us-data/cdl-waypoint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/open-us-data/cdl-waypoint-mcp)
+
 An MCP server that gives AI assistants the data behind [CDL Waypoint](https://cdldotguide.com): state rules for the DOT medical card, state CDL fees, clinics for the DOT physical, public CDL training locations, and two calculators built on the federal rules.
 
 It reads the site's public JSON API at `https://cdldotguide.com/api/v1/` and nothing else. There is no key and no account. Files are cached in memory for six hours, so a normal session makes only a handful of requests.
