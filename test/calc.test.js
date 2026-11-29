@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { medicalCardExpiration, hoursOfService, addMonthsClamped, parseIsoDate, hoursText } from "../src/cdl/calc.js";
+import { medicalCardExpiration, hoursOfService, addMonthsClamped, parseIsoDate, hoursText, cdlCostEstimate } from "../src/cdl/calc.js";
 
 test("addMonthsClamped keeps the day or clamps to month end", () => {
   const iso = (s, n) => addMonthsClamped(parseIsoDate(s), n).toISOString().slice(0, 10);
@@ -76,4 +76,15 @@ test("hoursText rounds to minutes", () => {
   assert.equal(hoursText(0), "0 h 00 min");
   assert.equal(hoursText(2.25), "2 h 15 min");
   assert.equal(hoursText(10 + 1 / 60), "10 h 01 min");
+});
+
+test("cost estimate: a no_fee fee is a row that adds nothing, not a missing fee", () => {
+  const state = {
+    name: "Test",
+    fees: { summary: { clp: { usd: 30 }, cdl_initial: { usd: 74 }, knowledge_test: { usd: 0, no_fee: true }, skills_test: null } },
+  };
+  const r = cdlCostEstimate(state, { school_class_a_median_usd: 5000, dot_physical_median_usd: 100 });
+  assert.deepEqual(r.missing, ["skills test"]);
+  assert.deepEqual(r.rows[2], { label: "Knowledge test", usd: 0, noFee: true });
+  assert.equal(r.total, 30 + 74 + 5000 + 100);
 });

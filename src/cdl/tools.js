@@ -15,6 +15,20 @@ import { NOT_LEGAL_ADVICE, sourceLine, latestDate, addressText, plural } from ".
 import { fold, usd, suggest, unique, textResult, errorResult } from "../lib/text.js";
 import { NotFoundError, UpstreamError } from "../lib/http.js";
 
+/** Text for a fee the state publishes as free (the API marks it no_fee); never "$0". */
+const NO_FEE = "No fee";
+
+/** "$25", or "No fee" when the API marks the fee as free. */
+function feeText(fee) {
+  return fee.no_fee ? NO_FEE : usd(fee.usd);
+}
+
+/** "1,234 clinics"; "no clinics listed" when the count is missing or zero (never "0"). */
+function countPhrase(counts, key, noun) {
+  const n = counts?.[key];
+  return n ? `${n.toLocaleString("en-US")} ${noun}` : `no ${noun} listed`;
+}
+
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 const PURE = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 
@@ -141,7 +155,7 @@ export function registerTools(server, api) {
       const [list, nppes, tpr] = await Promise.all([api.states(), api.source("nppes"), api.source("tpr")]);
       const lines = list.states.map(
         (s) =>
-          `${s.code}  ${s.name}: ${s.counts.clinics.toLocaleString("en-US")} clinics, ${s.counts.cdl_training_locations.toLocaleString("en-US")} CDL training locations - ${s.pages.hub}`,
+          `${s.code}  ${s.name}: ${countPhrase(s.counts, "clinics", "clinics")}, ${countPhrase(s.counts, "cdl_training_locations", "CDL training locations")} - ${s.pages.hub}`,
       );
       return textResult(
         [
@@ -230,7 +244,7 @@ export function registerTools(server, api) {
       const summary = Object.values(fees.summary ?? {}).filter(Boolean);
       if (summary.length) {
         out.push("", "Fees (summary):");
-        for (const f of summary) out.push(`- ${f.label}: ${usd(f.usd)}${f.note ? ` (${f.note})` : ""} - as published: "${f.as_published}"`);
+        for (const f of summary) out.push(`- ${f.label}: ${feeText(f)}${f.note ? ` (${f.note})` : ""} - as published: "${f.as_published}"`);
       }
       if (fees.items?.length) {
         out.push("", "All published fee items:");
@@ -239,7 +253,7 @@ export function registerTools(server, api) {
           const key = `${it.label}|${it.usd}|${it.source?.url}`;
           if (seen.has(key)) continue; // the same fee can be filed under two items
           seen.add(key);
-          out.push(`- ${it.label}: ${usd(it.usd)}${it.note ? ` (${it.note})` : ""} - ${it.source?.url ?? ""}`);
+          out.push(`- ${it.label}: ${feeText(it)}${it.note ? ` (${it.note})` : ""} - ${it.source?.url ?? ""}`);
         }
       }
       const tu = st.class_a_tuition;
@@ -253,7 +267,7 @@ export function registerTools(server, api) {
       }
       const est = cdlCostEstimate(st, tools.national_figures, { school_price_usd, hazmat });
       out.push("", `Estimated first Class A CDL: about ${usd(est.total)}`);
-      for (const r of est.rows) out.push(`- ${r.label}: ${usd(r.usd)}`);
+      for (const r of est.rows) out.push(`- ${r.label}: ${r.noFee ? NO_FEE : usd(r.usd)}`);
       if (est.missing.length) out.push(`${st.name} does not publish online: ${est.missing.join(", ")}.`);
       out.push(
         `Estimate method: ${st.cost_estimate_inputs?.tool ?? "https://cdldotguide.com/tools/cdl-cost-estimator/"} ; national figures: ${tools.national_figures?.page ?? ""}`,

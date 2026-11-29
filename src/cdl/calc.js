@@ -158,7 +158,10 @@ export function cdlCostEstimate(state, national, { school_price_usd, hazmat = fa
   let total = 0;
   for (const [key, label] of COST_FEE_KEYS) {
     const fee = summary[key];
-    if (fee && fee.usd != null) {
+    if (fee && fee.no_fee) {
+      // the state publishes this step as free: a row that reads "No fee", not a missing fee
+      rows.push({ label, usd: 0, noFee: true });
+    } else if (fee && fee.usd != null) {
       rows.push({ label, usd: fee.usd });
       total += fee.usd;
     } else missing.push(label.toLowerCase());

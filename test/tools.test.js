@@ -204,3 +204,33 @@ test("resources: openapi, data dates, terms", async () => {
   const terms = JSON.parse((await client.readResource({ uri: "cdl-waypoint://terms.json" })).contents[0].text);
   assert.equal(terms.attribution, idx.meta.terms.attribution);
 });
+
+test("a free fee reads No fee and is not missing; a missing count never prints a number", async () => {
+  // the API marks a step the state publishes as free with no_fee: true and usd 0 (e.g. the Wisconsin knowledge test)
+  const base = fixtureFetch();
+  const patched = async (url, init) => {
+    const path = new URL(url).pathname;
+    const res = await base(url, init);
+    if (path.endsWith("/states/dc.json")) {
+      const st = await res.json();
+      const free = { label: "Knowledge test", usd: 0, no_fee: true, as_published: "Knowledge test", note: "" };
+      st.fees.summary.knowledge_test = free;
+      st.fees.items = [...(st.fees.items ?? []), { item: "knowledge_test", label: "Knowledge test", usd: 0, no_fee: true, note: "", source: { title: "t", url: "https://dmv.dc.gov/" } }];
+      return new Response(JSON.stringify(st), { status: 200 });
+    }
+    if (path.endsWith("/states.json")) {
+      const list = await res.json();
+      delete list.states[0].counts.clinics;
+      return new Response(JSON.stringify(list), { status: 200 });
+    }
+    return res;
+  };
+  const c = await connect(createServer({ fetch: patched }));
+  let { text } = await call(c, "get_state_cdl_costs", { state: "dc" });
+  assert.match(text, /- Knowledge test: No fee/);
+  assert.doesNotMatch(text, /\$0(?![\d.,])/);
+  assert.doesNotMatch(text, /does not publish online:[^\n]*knowledge test/);
+  ({ text } = await call(c, "list_states"));
+  const first = fx("states.json").states[0];
+  assert.ok(text.includes(`${first.code}  ${first.name}: no clinics listed, `), text);
+});
